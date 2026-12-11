@@ -1,5 +1,6 @@
 <!-- <ul>
   <li style="font-weight: bold">5D AI Mechanism</li>
+  <li style="font-weight: bold">Independent 4-Zone Intensity Control</li>
   <li style="font-weight: bold">Ankle Stretching &amp; Foot Massage</li>
   <li style="font-weight: bold">AI Health Detection System</li>
   <li style="font-weight: bold">Ergonomic Reclining System</li>
@@ -667,6 +668,55 @@
           padding-top: clamp(20px, 2.4vw, 34px);
         }
       }
+
+      #aspen-product .aspen-intensity {
+        padding: 24px var(--aspen-inset) 32px;
+        background: #e2e9ed;
+      }
+
+      #aspen-product .aspen-intensity-photo {
+        width: min(100%, 470px);
+        margin-inline: auto;
+      }
+
+      #aspen-product .aspen-intensity-metrics {
+        grid-template-columns: 43% minmax(0, 1fr);
+        margin-top: 16px;
+        padding: 10px 0 0;
+        border-color: #a6b1b7;
+        border-bottom: 0;
+      }
+
+      #aspen-product .aspen-intensity-metrics li {
+        display: block;
+        padding: 4px 4px 4px 8px;
+        line-height: 1.2;
+      }
+
+      #aspen-product .aspen-intensity-metrics li + li {
+        padding-left: clamp(20px, 3.5vw, 44px);
+        border-top: 0;
+        border-left: 1px solid #a6b1b7;
+      }
+
+      @media (min-width: 980px) {
+        #aspen-product .aspen-intensity {
+          grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+          align-items: center;
+          padding: 0 5% 0 8%;
+        }
+
+        #aspen-product .aspen-intensity-photo {
+          order: 1;
+          align-self: end;
+          width: 100%;
+          margin-top: 72px;
+        }
+
+        #aspen-product .aspen-intensity-copy {
+          padding-block: 40px;
+        }
+      }
     </style>
   </head>
 
@@ -674,7 +724,7 @@
     <div id="aspen-product" class="sections aspen-product tw-mx-auto tw-w-full">
       <div class="tw-mb-20">
         <iframe
-          src="https://www.youtube.com/embed/zretNjdBOGE?mute=1&autoplay=1"
+          src="https://www.youtube.com/embed/_4YTp3vBZqI?mute=1&autoplay=1"
           frameborder="0"
           class="tw-aspect-video tw-w-full"
         ></iframe>
@@ -873,6 +923,47 @@
             </div>
           </li>
         </ul>
+      </section>
+
+      <section
+        class="aspen-section aspen-intensity aspen-feature-grid tw-grid"
+        aria-labelledby="aspen-intensity"
+      >
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/Osaki_Aspen_5D_product_page.webp?v=1797006340"
+          alt="Aspen tablet showing the intensity settings for the neck and shoulders, back, waist, and hips"
+          width="1500"
+          height="1334"
+          class="aspen-intensity-photo"
+          loading="lazy"
+        />
+
+        <div class="aspen-intensity-copy">
+          <p class="aspen-eyebrow">Personalized Massage Control</p>
+          <h2 id="aspen-intensity" class="aspen-title">
+            Independent 4-Zone Intensity Control
+          </h2>
+          <p class="aspen-copy">
+            Independently adjust massage intensity across four body zones: neck
+            and shoulders, back, waist, and hips. With 10 intensity levels per
+            zone and 10,000 possible combinations, you can set a different
+            massage intensity for each area based on your comfort preferences.
+          </p>
+          <ul class="aspen-metrics aspen-intensity-metrics tw-grid">
+            <li>
+              <strong>4</strong>
+              <span class="aspen-metric-label"
+                >Independent<br />Body Zones</span
+              >
+            </li>
+            <li>
+              <strong>10</strong>
+              <span class="aspen-metric-label">
+                Intensity<br />Levels per Zone
+              </span>
+            </li>
+          </ul>
+        </div>
       </section>
 
       <section class="aspen-section aspen-inset" aria-labelledby="aspen-ankle">
