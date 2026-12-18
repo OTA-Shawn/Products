@@ -1,0 +1,2414 @@
+<!-- <ul class="feature-section">
+    <li>Computer Body Scan</li>
+    <li>Intelligent Voice Control</li>
+    <li>Deep Calf Kneading</li>
+    <li>4D Massage Mechanism</li>
+    <li>SL-Track</li>
+    <li>Lumbar & Feat Heating</li>
+    <li>24 Auto Programs</li>
+    <li>6 Manual Programs</li>
+    <li>26 Cell Full Body Air Massage</li>
+    <li>6.5 inches Extendable Footrest</li>
+  </ul> -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link
+  href="https://ota-shawn.github.io/Products/globalProductDescription.css"
+  rel="stylesheet"
+/>
+<link href="../globalProductDescription.css" rel="stylesheet" />
+
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sen:wght@400..800&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    .pp-font {
+      font-family: "Nunito", sans-serif;
+    }
+
+    .pp-desktop-black {
+      background-color: #000000;
+    }
+
+    .pp-sphere-swatch {
+      background-image:
+        radial-gradient(
+          circle at 40% 35%,
+          #ffffff 0 8%,
+          rgba(255, 255, 255, 0) 50%
+        ),
+        conic-gradient(
+          from 210deg,
+          #0e0e0e 0deg,
+          #a7a6a0 60deg,
+          #b1a090 150deg,
+          #291a15 290deg,
+          #0e0e0e 360deg
+        );
+    }
+
+    .desktop-only-header {
+      display: block;
+    }
+    .mobile-only-header {
+      display: none;
+    }
+
+    #signature-sections {
+      --signature-cream: #f7f2e9;
+      --signature-gutter: 8.333%;
+      container: signature / inline-size;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .pinnacle-signature :is(h2, h3, p) {
+      margin: 0;
+    }
+
+    .pinnacle-signature :is(a, button):focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 3px;
+    }
+
+    .signature-overview {
+      padding: clamp(8px, 0.65cqw, 14px) var(--signature-gutter)
+        clamp(28px, 3.8cqw, 72px);
+      background: #201f1d;
+      color: var(--signature-cream);
+    }
+
+    .signature-overview-heading {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 4px 16px;
+      margin-bottom: clamp(8px, 0.7cqw, 14px);
+    }
+
+    .signature-overview-heading h2 {
+      color: inherit;
+      font-size: clamp(1rem, 1.35cqw, 1.625rem);
+      font-weight: 500;
+      line-height: 1.25;
+    }
+
+    .signature-overview-heading a {
+      color: inherit;
+      font-size: clamp(0.8125rem, 0.95cqw, 1.125rem);
+      line-height: 1.4;
+      text-decoration: underline;
+    }
+
+    .signature-cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(10px, 1.05cqw, 20px);
+    }
+
+    .signature-card {
+      display: grid;
+      grid-template-columns: clamp(68px, 6.55cqw, 128px) minmax(0, 1fr);
+      min-height: clamp(82px, 6.7cqw, 128px);
+      border: 1px solid #554e45;
+      border-radius: 4px;
+      background: #252320;
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .signature-card:hover {
+      border-color: #a49a8e;
+      background: #302d29;
+    }
+
+    .signature-card img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border-radius: 3px 0 0 3px;
+      object-fit: cover;
+    }
+
+    .signature-card-copy {
+      display: flex;
+      flex-direction: column;
+      gap: clamp(3px, 0.3cqw, 6px);
+      padding: clamp(6px, 0.55cqw, 10px) clamp(8px, 0.8cqw, 16px);
+      font-size: clamp(0.9375rem, 1.08cqw, 1.25rem);
+      line-height: 1.25;
+    }
+
+    .signature-card-description {
+      max-width: 27ch;
+      font-size: 0.875em;
+    }
+
+    .signature-card-action {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+      margin-top: auto;
+      font-size: 0.875em;
+    }
+
+    .signature-card-arrow {
+      display: grid;
+      flex: none;
+      width: 1.5em;
+      height: 1.25em;
+      place-items: center;
+      border: 1px solid #766d61;
+      border-radius: 4px;
+      font-size: 1.2em;
+      line-height: 1;
+    }
+
+    #signature-section2,
+    .signature-slide {
+      scroll-margin-top: 16px;
+    }
+
+    .signature-intro {
+      padding: clamp(48px, 6.45cqw, 120px) var(--signature-gutter)
+        clamp(24px, 2.9cqw, 56px);
+      background: #fff;
+      color: #111;
+      text-align: center;
+    }
+
+    .signature-eyebrow {
+      font-size: clamp(0.875rem, 1.45cqw, 1.5rem);
+      font-weight: 700;
+      letter-spacing: 0.19em;
+      line-height: 1.3;
+      text-transform: uppercase;
+    }
+
+    .signature-intro h2 {
+      margin-top: clamp(6px, 0.6cqw, 12px);
+      color: inherit;
+      font-size: clamp(2.125rem, 3.4cqw, 4rem);
+      font-weight: 700;
+      line-height: 1.16;
+    }
+
+    .signature-intro .signature-tagline {
+      margin-top: clamp(4px, 0.4cqw, 8px);
+      font-size: clamp(1rem, 1.46cqw, 1.75rem);
+      line-height: 1.45;
+      text-wrap: balance;
+    }
+
+    .signature-feature-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px clamp(16px, 4cqw, 76px);
+      margin-top: clamp(10px, 1cqw, 20px);
+    }
+
+    .signature-feature-nav a {
+      position: relative;
+      padding: 0.43em 0 0.57em;
+      color: #626262;
+      font-size: clamp(0.9375rem, 1.45cqw, 1.625rem);
+      font-weight: 600;
+      line-height: 1.25;
+      text-decoration: none;
+    }
+
+    .signature-feature-nav a:is(:hover, [aria-current="true"]) {
+      color: #855000;
+    }
+
+    .signature-feature-nav a[aria-current="true"]::after {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      width: min(clamp(80px, 8.3cqw, 160px), 80%);
+      height: clamp(4px, 0.4cqw, 7px);
+      transform: translateX(-50%);
+      background: currentColor;
+      content: "";
+    }
+
+    .signature-carousel {
+      position: relative;
+      isolation: isolate;
+      background: #000;
+      color: var(--signature-cream);
+    }
+
+    .signature-slides {
+      touch-action: pan-y pinch-zoom;
+    }
+
+    .signature-slide {
+      display: grid;
+    }
+
+    .signature-slide > * {
+      grid-area: 1 / 1;
+    }
+
+    .signature-slide img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+
+    .signature-slide-copy {
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 37.5% minmax(0, 1fr);
+      align-self: start;
+      padding: 5.6% var(--signature-gutter) 5%;
+    }
+
+    .signature-slide--photo .signature-slide-copy {
+      /* background: linear-gradient(#000d, #000b 74%, transparent); */
+    }
+
+    .signature-slide-copy h3 {
+      padding-right: 12px;
+      color: inherit;
+      font-size: clamp(1.75rem, 2.92cqw, 3.5rem);
+      font-weight: 400;
+      line-height: 1.28;
+    }
+
+    .signature-slide-copy p {
+      max-width: 68ch;
+      margin-top: 4px;
+      font-size: clamp(1rem, 1.46cqw, 1.75rem);
+      line-height: 1.5;
+    }
+
+    .signature-control {
+      position: absolute;
+      z-index: 2;
+      top: 50%;
+      display: grid;
+      width: clamp(44px, 4.6cqw, 88px);
+      padding: 0;
+      place-items: center;
+      aspect-ratio: 1;
+      transform: translateY(-50%);
+      border: 2px solid #fffc;
+      border-radius: 50%;
+      background: #0009;
+      color: #fff;
+      font-family: inherit;
+      font-size: clamp(1.625rem, 2.7cqw, 3rem);
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .signature-control:hover {
+      background: #000d;
+    }
+
+    .signature-control[data-signature-step="-1"] {
+      left: 6%;
+    }
+
+    .signature-control[data-signature-step="1"] {
+      right: 6%;
+    }
+
+    .signature-control[hidden],
+    .signature-slide[hidden] {
+      display: none;
+    }
+
+    .signature-status {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+
+    @container signature (width < 900px) {
+      .signature-overview {
+        padding: 18px 20px 24px;
+      }
+
+      .signature-overview-heading {
+        column-gap: 8px;
+        margin-bottom: 12px;
+      }
+
+      .signature-overview-heading h2 {
+        font-size: clamp(0.875rem, 3.8cqw, 1rem);
+      }
+
+      .signature-cards {
+        grid-template-columns: 1fr;
+      }
+
+      .signature-card {
+        grid-template-columns: 76px minmax(0, 1fr);
+        min-height: 76px;
+      }
+
+      .signature-card-copy {
+        gap: 4px;
+        padding: 8px 10px;
+      }
+
+      .signature-card-description {
+        max-width: none;
+      }
+
+      .signature-intro {
+        padding: 40px 20px 24px;
+      }
+
+      .signature-intro h2 {
+        font-size: clamp(1.75rem, 7cqw, 2.125rem);
+        text-wrap: balance;
+      }
+
+      .signature-slide > * {
+        grid-area: auto;
+      }
+
+      .signature-slide .signature-slide-copy {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding: 26px 20px 16px;
+        background: none;
+        color: var(--signature-cream);
+      }
+
+      .signature-slide-copy h3 {
+        font-size: clamp(1.5rem, 5.6cqw, 1.75rem);
+      }
+
+      .signature-slide--photo h3 br {
+        display: none;
+      }
+
+      .signature-slide img {
+        aspect-ratio: 2 / 1;
+        object-position: center bottom;
+      }
+
+      .signature-control {
+        top: auto;
+        bottom: 25cqw;
+        transform: translateY(50%);
+      }
+    }
+
+    @media (max-width: 1024px) {
+      .pp-desktop-black {
+        background-color: initial;
+      }
+
+      .desktop-only-header {
+        display: none;
+      }
+      .mobile-only-header {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="signature-sections">
+    <section
+      id="signature-section1"
+      class="pinnacle-signature signature-overview"
+      aria-labelledby="signature-overview-title"
+    >
+      <div class="signature-overview-heading">
+        <h2 id="signature-overview-title">Explore what makes it Signature.</h2>
+        <a href="#signature-section2">
+          View all features <span aria-hidden="true">&darr;</span>
+        </a>
+      </div>
+      <div class="signature-cards">
+        <a class="signature-card" href="#signature-duoflex">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/1.pinnacleLE_5D_4D.webp?v=1797611192"
+            alt=""
+          />
+          <span class="signature-card-copy">
+            <strong>5D+4D DuoFlex Precision Mechanism</strong>
+            <span class="signature-card-description">
+              Dual mechanisms for back and lower-body massage.
+            </span>
+            <span class="signature-card-action">
+              Explore feature
+              <span class="signature-card-arrow" aria-hidden="true"
+                >&rarr;</span
+              >
+            </span>
+          </span>
+        </a>
+        <!-- The AI BioSense and TriZone thumbnail filenames are swapped on Shopify. -->
+        <a class="signature-card" href="#signature-biosense">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/2.pinnacleLE_trizone.webp?v=1797611192"
+            alt=""
+          />
+          <span class="signature-card-copy">
+            <strong>AI BioSense</strong>
+            <span class="signature-card-description">
+              A sensor-guided, personalized massage experience.
+            </span>
+            <span class="signature-card-action">
+              Explore feature
+              <span class="signature-card-arrow" aria-hidden="true"
+                >&rarr;</span
+              >
+            </span>
+          </span>
+        </a>
+        <a class="signature-card" href="#signature-trizone">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/3.pinnacleLE_AI_biosense.webp?v=1797611192"
+            alt=""
+          />
+          <span class="signature-card-copy">
+            <strong>TriZone Calf Kneading</strong>
+            <span class="signature-card-description">
+              Flexible recline for a deeper stretch.
+            </span>
+            <span class="signature-card-action">
+              Explore feature
+              <span class="signature-card-arrow" aria-hidden="true"
+                >&rarr;</span
+              >
+            </span>
+          </span>
+        </a>
+      </div>
+    </section>
+    <section
+      id="signature-section2"
+      class="pinnacle-signature tw-mb-40"
+      aria-labelledby="signature-technologies-title"
+      tabindex="-1"
+    >
+      <div class="signature-intro">
+        <p class="signature-eyebrow">Signature Technologies</p>
+        <h2 id="signature-technologies-title">Precision in Every Motion.</h2>
+        <p class="signature-tagline">
+          Advanced technology. Deeply personalized relief.
+        </p>
+        <nav class="signature-feature-nav" aria-label="Signature technologies">
+          <a href="#signature-duoflex">5D+4D DuoFlex Precision Mechanism</a>
+          <a href="#signature-biosense">AI BioSense</a>
+          <a href="#signature-trizone">TriZone Calf Kneading</a>
+        </nav>
+      </div>
+
+      <div
+        class="signature-carousel"
+        role="group"
+        aria-label="Signature feature details"
+        aria-roledescription="carousel"
+      >
+        <div id="signature-slides" class="signature-slides">
+          <article
+            id="signature-duoflex"
+            class="signature-slide"
+            aria-labelledby="signature-duoflex-title"
+          >
+            <div class="signature-slide-copy">
+              <h3 id="signature-duoflex-title">
+                5D+4D DuoFlex <br />
+                Precision Mechanism
+              </h3>
+              <p>
+                The adaptive 5D pressure mechanism senses and adjusts to your
+                body’s needs for a personalized back massage. An air-powered 4D
+                mechanism delivers a consistent, deep massage to the glutes and
+                upper hamstrings.
+              </p>
+            </div>
+            <img
+              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/4.pinnacleLE_5D_4D.webp?v=1797611192"
+              alt="Illustration of dual massage rollers beneath a reclining body"
+            />
+          </article>
+          <article
+            id="signature-biosense"
+            class="signature-slide signature-slide--photo tw-text-black"
+            aria-labelledby="signature-biosense-title"
+          >
+            <div class="signature-slide-copy">
+              <h3 id="signature-biosense-title">
+                AI <br />
+                BioSense
+              </h3>
+              <p>
+                The AI health sensor monitors fatigue levels, heart rate, HRV,
+                and microcirculation. Based on your current tension and stress
+                levels, it delivers a personalized massage program tailored to
+                your needs.
+              </p>
+            </div>
+            <img
+              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/6.pinnacleLE_AI_biosense.webp?v=1797611192"
+              alt="A hand holding the AI BioSense health sensor"
+            />
+          </article>
+          <article
+            id="signature-trizone"
+            class="signature-slide signature-slide--photo tw-text-black"
+            aria-labelledby="signature-trizone-title"
+          >
+            <div class="signature-slide-copy">
+              <h3 id="signature-trizone-title">
+                TriZone <br />
+                Calf Kneading
+              </h3>
+              <p>
+                Dual foot rollers and advanced rear and side calf scrapers
+                deliver a deeply soothing massage. This distinctive
+                configuration provides comprehensive relief and exceptional
+                lower-leg comfort.
+              </p>
+            </div>
+            <img
+              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/5.pinnacleLE_trizone.webp?v=1797611192"
+              alt="Calves and feet in the chair’s TriZone massage cradle"
+            />
+          </article>
+        </div>
+
+        <button
+          class="signature-control"
+          type="button"
+          data-signature-step="-1"
+          aria-label="Previous feature"
+          aria-controls="signature-slides"
+          hidden
+        >
+          <span aria-hidden="true">&larr;</span>
+        </button>
+        <button
+          class="signature-control"
+          type="button"
+          data-signature-step="1"
+          aria-label="Next feature"
+          aria-controls="signature-slides"
+          hidden
+        >
+          <span aria-hidden="true">&rarr;</span>
+        </button>
+        <p class="signature-status" aria-live="polite" aria-atomic="true"></p>
+      </div>
+    </section>
+  </div>
+  <div
+    class="sections pp-font tw-m-auto tw-flex tw-flex-col tw-text-base tw-leading-normal min-[480px]:tw-w-[480px] md:tw-w-[768px] lg:tw-w-[1024px]"
+  >
+    <div class="">
+      <img
+        src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/1.PinnacleDuoFlex_main.webp"
+        alt="PinnacleDuoFlex_main"
+        class="!tw-w-full"
+      />
+      <div
+        class="tw-mb-4 tw-py-10 tw-pt-4 tw-text-xl lg:tw-mx-10"
+        style="color: #777"
+      >
+        The Osaki Pinnacle 5D DuoFlex AI has been four years in the making,
+        engineered by the industry’s top designers to deliver features found in
+        no other chair. Every detail, from its design to its advanced functions,
+        reflects countless hours of refinement to create a massage experience
+        unlike anything else. Packed with innovative technology from head to
+        toe, it’s the most intuitive massage chair you’ll ever experience.
+      </div>
+    </div>
+
+    <!-- Thumbnail Swatches Begin-->
+    <div
+      id="swatch-static-container"
+      class="tw-relative tw-mx-auto tw-mb-20 tw-w-full tw-max-w-xl"
+    >
+      <!-- SLIDER (horizontal scroll + snap) -->
+      <div class="tw-relative">
+        <div
+          id="slide-track"
+          class="tw-flex tw-h-96 tw-touch-pan-x tw-snap-x tw-snap-mandatory tw-overflow-x-auto tw-scroll-smooth sm:tw-overflow-hidden"
+          style="
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+          "
+        >
+          <!-- Slide 0 -->
+          <div
+            class="tw-flex tw-w-full tw-flex-none tw-snap-start tw-items-center tw-justify-center"
+          >
+            <img
+              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/2.PinnacleDuoFlex_Allcolor.webp"
+              alt="PinnacleDuoFlex_Allcolor"
+              class="tw-h-full tw-w-full tw-object-contain"
+            />
+          </div>
+
+          <!-- Slide 1 -->
+          <div
+            class="tw-flex tw-w-full tw-flex-none tw-snap-start tw-items-center tw-justify-center"
+          >
+            <img
+              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/3.PinnacleDuoFlex_Black.webp"
+              alt="PinnacleDuoFlex_Black"
+              class="tw-h-full tw-w-full tw-object-contain"
+            />
+          </div>
+
+          <!-- Slide 2 -->
+          <div
+            class="tw-flex tw-w-full tw-flex-none tw-snap-start tw-items-center tw-justify-center"
+          >
+            <img
+              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/4.PinnacleDuoFlex_Brown.webp"
+              alt="PinnacleDuoFlex_Brown"
+              class="tw-h-full tw-w-full tw-object-contain"
+            />
+          </div>
+
+          <!-- Slide 3 -->
+          <div
+            class="tw-flex tw-w-full tw-flex-none tw-snap-start tw-items-center tw-justify-center"
+          >
+            <img
+              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/5.PinnacleDuoFlex_Taupe.webp"
+              alt="PinnacleDuoFlex_Taupe"
+              class="tw-h-full tw-w-full tw-object-contain"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Arrows (optional: hide on mobile with tw-hidden sm:tw-inline-flex) -->
+      <button
+        id="static-prev"
+        class="tw-absolute tw-left-2 tw-top-1/2 tw--translate-y-1/2 tw-rounded-full tw-bg-black tw-bg-opacity-50 tw-p-2 tw-text-white hover:tw-cursor-pointer hover:tw-bg-opacity-100 focus:tw-outline-none"
+        aria-label="Previous slide"
+      >
+        &#10094;
+      </button>
+
+      <button
+        id="static-next"
+        class="tw-absolute tw-right-2 tw-top-1/2 tw--translate-y-1/2 tw-rounded-full tw-bg-black tw-bg-opacity-50 tw-p-2 tw-text-white hover:tw-cursor-pointer hover:tw-bg-opacity-100 focus:tw-outline-none"
+        aria-label="Next slide"
+      >
+        &#10095;
+      </button>
+
+      <!-- Swatches (also horizontally scrollable if needed) -->
+      <div class="tw-mt-4 tw-flex tw-w-full tw-justify-center">
+        <div
+          class="tw-flex tw-max-w-full tw-gap-2 tw-overflow-x-auto tw-rounded-full tw-bg-gray-100 tw-p-4 tw-px-6"
+          style="-webkit-overflow-scrolling: touch"
+        >
+          <button
+            class="swatch-button tw-h-8 tw-w-8 tw-rounded-full hover:tw-cursor-pointer focus:tw-outline-none"
+            style="
+              background-image:
+                radial-gradient(
+                  circle at 40% 35%,
+                  oklab(1 0 0 / 1) 0 4%,
+                  oklab(1 0 0 / 0) 50%
+                ),
+                conic-gradient(
+                  from 0deg,
+                  oklab(76.8% 0.001 0.01) 0deg,
+                  oklab(41.598% 0.01388 0.04585) 90deg,
+                  oklab(19.241% 0.00154 0.00046) 180deg,
+                  oklab(45.45% 0.0193 0.08842) 270deg,
+                  oklab(76.8% 0.001 0.01) 360deg
+                );
+            "
+            data-index="0"
+            aria-label="swatch2"
+          ></button>
+          <button
+            class="swatch-button tw-h-8 tw-w-8 tw-rounded-full hover:tw-cursor-pointer focus:tw-outline-none"
+            style="background-color: #1d1d1d"
+            data-index="1"
+            aria-label="swatch0"
+          ></button>
+
+          <button
+            class="swatch-button tw-h-8 tw-w-8 tw-rounded-full hover:tw-cursor-pointer focus:tw-outline-none"
+            style="background-color: #4b3c2a"
+            data-index="2"
+            aria-label="swatch1"
+          ></button>
+
+          <button
+            class="swatch-button tw-h-8 tw-w-8 tw-rounded-full hover:tw-cursor-pointer focus:tw-outline-none"
+            style="background-color: #e1d9d3"
+            data-index="3"
+            aria-label="swatch2"
+          ></button>
+        </div>
+      </div>
+    </div>
+    <!-- Thumbnail Swatches End -->
+    <div class="pp-desktop-black tw-overflow-hidden tw-py-20">
+      <div
+        class="tw-mb-10 tw-items-center tw-gap-y-4 lg:tw-rounded-3xl lg:tw-p-10"
+      >
+        <div
+          class="tw-hidden lg:tw-flex lg:tw-flex-row lg:tw-items-center lg:tw-gap-10"
+        >
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/6.PinnacleDuoFlex_AI_Logo.webp"
+            alt="PinnacleDuoFlex_AI_Logo"
+            class="tw-w-60"
+          />
+          <div
+            class="tw-text-4xl tw-font-semibold tw-uppercase"
+            style="color: #4dfbff"
+          >
+            Pinnacle 5D <br />
+            DuoFlex’s AI features
+          </div>
+        </div>
+        <div
+          class="tw-mb-20 tw-grid tw-items-center tw-space-y-4 lg:tw-mb-0 lg:tw-grid-cols-2 lg:tw-p-10 lg:tw-pb-10"
+        >
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/7.PinnacleDuoFlex_AI_feature.webp"
+            alt="PinnacleDuoFlex_AI_feature"
+            class=" "
+          />
+          <div class="tw-text-lg tw-text-gray-600 lg:tw-text-gray-300">
+            The Pinnacle 5D DuoFlex AI massage chair features an
+            <b class="tw-brightness-50 lg:tw-brightness-150"
+              >advanced health monitoring system</b
+            >
+            that detects various metrics such as fatigue index, heart rate,
+            blood oxygen levels, microcirculation, and heart rate variability.
+            Using this data, its AI-driven technology can craft a personalized
+            massage experience tailored to your body’s current condition.
+          </div>
+        </div>
+      </div>
+      <img
+        src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/8.PinnacleDuoFlex_3Step.webp"
+        alt="PinnacleDuoFlex_3Step"
+        class="tw-mb-40 tw-hidden lg:tw-block"
+      />
+      <div class="tw-mb-20 tw-gap-10">
+        <div
+          class="tw-hidden tw-text-center tw-text-4xl tw-font-semibold tw-uppercase tw-text-white lg:tw-block"
+        >
+          AI Health Detection
+        </div>
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/9.PinnacleDuoFlex_Healthdata.webp"
+          alt="PinnacleDuoFlex_Healthdata"
+          style="object-position: 15% 50%"
+          class="tw-h-96 tw-object-cover lg:tw-h-auto lg:tw-bg-black"
+        />
+        <div
+          class="tw-pt-4 tw-text-lg tw-text-gray-600 lg:tw-p-10 lg:tw-text-center lg:tw-text-gray-300"
+        >
+          Equipped with AI health sensor, it will monitor your health status
+          such as
+          <b class="tw-brightness-50 lg:tw-brightness-150"
+            >fatigue level, heart rate, HRV and microcirculation</b
+          >
+          and presents you with an overall health result. And the Pinnacle 5D
+          DuoFlex AI will then deliver your customized health check massage
+          program based on your current tension and stress levels.
+        </div>
+      </div>
+
+      <div class="tw-gap-10 lg:tw-mb-10">
+        <div
+          class="tw-hidden tw-text-4xl tw-font-semibold tw-uppercase lg:tw-block lg:tw-text-center lg:tw-text-white"
+        >
+          AI Body Massage
+          <b class="tw-text-blue-600">Pressure Level</b> <br />
+          & <b class="tw-text-blue-600">Shoulder Position Detection</b>
+        </div>
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/10.PinnacleDuoFlex_AIBody.webp"
+          alt="PinnacleDuoFlex_AIBody"
+          style="background-color: black"
+        />
+        <div
+          class="tw-pt-4 tw-text-lg tw-text-gray-600 lg:tw-p-10 lg:tw-text-center lg:tw-text-gray-300"
+        >
+          The Pinnacle 5D DuoFlex AI boasts
+          <b class="tw-brightness-50 lg:tw-brightness-150"
+            >a smart massage pressure</b
+          >
+          and
+          <b class="tw-brightness-50 lg:tw-brightness-150"
+            >shoulder position detection</b
+          >, adapting to your unique massage pressure level and your personal
+          contours as well as dimensions. Enjoy a personalized massage tailored
+          just for you.
+        </div>
+      </div>
+    </div>
+
+    <div class="tw-mb-20 lg:tw-bg-blue-50 lg:tw-py-20">
+      <div
+        class="tw-mb-20 tw-grid tw-items-center lg:tw-grid-cols-2 lg:tw-px-10"
+      >
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/11.PinnacleDuoFlex_Design.webp"
+          alt="PinnacleDuoFlex_Design"
+          class="lg:tw-rounded-3xl lg:tw-shadow-lg"
+        />
+        <div class="tw-space-y-4 tw-pt-4 lg:tw-p-10">
+          <div class="tw-text-4xl tw-font-semibold tw-uppercase">
+            <b class="tw-block tw-text-blue-600">Unique</b> Patented Design
+          </div>
+          <div class="tw-text-lg tw-text-gray-600">
+            Due to its advanced and distinctive design, the Pinnacle 5D DuoFlex
+            AI has been granted a design patent(International Patent No..:
+            30/021, 196) and
+            <b class="tw-brightness-50 tw-contrast-150"
+              >won a Gold Award at the Muse Design Awards</b
+            >.
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="tw-mb-20 tw-grid tw-items-center lg:tw-mb-40 lg:tw-grid-cols-2 lg:tw-px-10"
+      >
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/12.PinnacleDuoFlex_Tranquility.webp"
+          alt="PinnacleDuoFlex_Tranquility"
+          class="lg:tw-rounded-3xl lg:tw-shadow-lg"
+        />
+        <div class="tw-space-y-4 tw-pt-4 lg:tw-p-10">
+          <div class="tw-text-4xl tw-font-semibold tw-uppercase">
+            <b class="tw-block tw-text-blue-600">Tranquility</b>
+            Massage Tech
+          </div>
+          <div class="tw-text-lg tw-text-gray-600">
+            The Pinnacle 5D DuoFlex is equipped with the latest
+            <b class="tw-brightness-50 tw-contrast-150"
+              >noise reduction technology</b
+            >, and will provide users with a near silent environment. The
+            stillness and tranquil surrounding will enhance a massage experience
+            with absolutely no distractions.
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="tw-mb-20 tw-grid tw-gap-10 lg:tw-mx-10 lg:tw-mb-40 lg:tw-grid-cols-2"
+      >
+        <div class="tw-space-y-2">
+          <div
+            class="desktop-only-header tw-text-4xl tw-font-semibold tw-uppercase lg:tw-p-4 lg:tw-text-center"
+          >
+            <b class="tw-block tw-text-blue-600"> Dual 5D+4D </b>
+            Technology
+          </div>
+          <div
+            class="tw-overflow-hidden tw-bg-white lg:tw-rounded-3xl lg:tw-shadow-lg"
+          >
+            <img
+              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/13.PinnacleDuoFlex_5D4D.webp"
+              alt="PinnacleDuoFlex_5D4D"
+            />
+            <div
+              class="mobile-only-header tw-pt-4 tw-text-4xl tw-font-semibold tw-uppercase lg:tw-text-center"
+            >
+              <b class="tw-block tw-text-blue-600"> Dual 5D+4D </b>
+              Technology
+            </div>
+            <div
+              class="tw-pt-4 tw-text-lg tw-text-gray-600 lg:tw-p-10 lg:tw-pt-4"
+            >
+              The Pinnacle 5D DuoFlex AI chair features dual-mechanism
+              technology designed to address various body zones. The backrest is
+              equipped with the industry’s pioneering
+              <b class="tw-brightness-50 tw-contrast-150"
+                >adaptive 5D pressure mechanism</b
+              >, sensing the pressure and adapting to the user’s needs.
+              Meanwhile, the bottom section utilizes an air-powered 4D mechanism
+              to provide a consistent, deep massage targeting the glutes and the
+              upper hamstring area. <br /><br />
+            </div>
+          </div>
+        </div>
+
+        <div class="tw-space-y-2">
+          <div
+            class="desktop-only-header tw-text-4xl tw-font-semibold tw-uppercase lg:tw-p-4 lg:tw-text-center"
+          >
+            <b class="tw-text-blue-600">SL-Flex </b>
+            Track <br />
+            System
+          </div>
+          <div
+            class="tw-overflow-hidden tw-bg-white lg:tw-rounded-3xl lg:tw-shadow-lg"
+          >
+            <img
+              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/14.PinnacleDuoFlex_SLFlex.webp"
+              alt="PinnacleDuoFlex_SLFlex"
+            />
+            <div
+              class="mobile-only-header tw-pt-4 tw-text-4xl tw-font-semibold tw-uppercase lg:tw-text-center"
+            >
+              <b class="tw-text-blue-600">SL-Flex </b>
+              Track <br />
+              System
+            </div>
+            <div
+              class="tw-pt-4 tw-text-lg tw-text-gray-600 lg:tw-p-10 lg:tw-pt-4"
+            >
+              The initial application of SL-Flex features a variable angle
+              design that conforms to the contours of the human body, enabling
+              you to recline at a more
+              <b class="tw-brightness-50 tw-contrast-150"
+                >extensive 170-degree angle</b
+              >
+              compared to traditional zero-gravity positions. In synergy with
+              your movements, it facilitates extreme body stretching, delivering
+              a profound Thai massage experience. The flexible track delivers a
+              deeper, more dynamic stretch that flows seamlessly from the quads
+              up through the back
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="tw-mb-20 tw-mr-auto tw-overflow-hidden lg:tw-rounded-3xl lg:tw-px-10"
+      >
+        <div
+          class="desktop-only-header tw-text-4xl tw-font-semibold tw-uppercase lg:tw-p-4 lg:tw-text-center"
+        >
+          <b class="tw-text-blue-600">Zero Gravity</b> & <br />
+          <b class="tw-text-blue-600">Space Saving</b> Technology
+        </div>
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/15.PinnacleDuoFlex_ZG.webp"
+          alt="PinnacleDuoFlex_ZG"
+          class="lg:tw-rounded-3xl lg:tw-shadow-lg"
+        />
+        <div
+          class="tw-mx-auto tw-space-y-4 tw-pt-4 lg:tw-space-y-0 lg:tw-p-10 lg:tw-text-center"
+        >
+          <div
+            class="mobile-only-header tw-text-4xl tw-font-semibold tw-uppercase lg:tw-p-4 lg:tw-text-center"
+          >
+            <b class="tw-text-blue-600">Zero Gravity</b> & <br />
+            <b class="tw-text-blue-600">Space Saving</b> Technology
+          </div>
+          <div class="tw-mx-auto tw-text-lg tw-text-gray-600">
+            Inspired by NASA, the Pinnacle 5D DuoFlex AI provides
+            <b class="tw-brightness-50 tw-contrast-150"
+              >3-Stage Zero Gravity reclining</b
+            >
+            to allow the user to rest in a state of utter weightlessness,
+            Leisure Mode, Zero Gravity Mode and Cinema Mode. And it utilizes
+            Space Saving Technology to allow the chair to be placed only
+            <b class="tw-brightness-50 tw-contrast-150"
+              >1” away from the wall</b
+            >
+            and still achieve a totally full recline.
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="tw-mb-20 tw-mr-auto tw-overflow-hidden lg:tw-rounded-3xl lg:tw-px-10"
+      >
+        <div
+          class="desktop-only-header tw-text-4xl tw-font-semibold tw-uppercase lg:tw-p-4 lg:tw-text-center"
+        >
+          <b class="tw-block tw-text-blue-600">57-CELL FULL BODY</b>
+          AIR MASSAGE
+        </div>
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/16.PinnacleDuoFlex_57Aircell.webp"
+          alt="PinnacleDuoFlex_57Aircell"
+          class="lg:tw-rounded-3xl lg:tw-shadow-lg"
+        />
+        <div
+          class="tw-mx-auto tw-space-y-4 tw-pt-4 lg:tw-space-y-0 lg:tw-p-10 lg:tw-text-center"
+        >
+          <div
+            class="mobile-only-header tw-text-4xl tw-font-semibold tw-uppercase lg:tw-p-4 lg:tw-text-center"
+          >
+            <b class="tw-block tw-text-blue-600">57-CELL FULL BODY</b>
+            AIR MASSAGE
+          </div>
+          <div class="tw-mx-auto tw-text-lg tw-text-gray-600">
+            Experience luxury and therapeutic relief with the new massage chair,
+            featuring 57 airbags for a full-body massage. It has 33 airbags for
+            the <b class="tw-brightness-50 tw-contrast-150">shoulders</b>,
+            <b class="tw-brightness-50 tw-contrast-150">arms</b>,
+            <b class="tw-brightness-50 tw-contrast-150">lumbar</b>,
+            <b class="tw-brightness-50 tw-contrast-150">seat</b> and
+            <b class="tw-brightness-50 tw-contrast-150">seatside</b>, 8 airbags
+            for the <b class="tw-brightness-50 tw-contrast-150">calves</b>, and
+            16 airbags for the
+            <b class="tw-brightness-50 tw-contrast-150">feet</b>. Enhanced with
+            heat pads in key areas and foot rollers, this chair offers
+            unparalleled comfort, soothing muscles, and improving circulation.
+            Enjoy the ultimate in relaxation and well-being with this innovative
+            massage chair.
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="tw-mb-20 tw-grid tw-items-center lg:tw-grid-cols-2 lg:tw-px-10"
+      >
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/17.PinnacleDuoFlex_Heating.webp"
+          alt="PinnacleDuoFlex_Heating"
+          class="lg:tw-rounded-3xl lg:tw-shadow-lg"
+        />
+        <div class="tw-space-y-4 tw-pt-4 lg:tw-p-10">
+          <div class="tw-text-4xl tw-font-semibold tw-uppercase">
+            <b class="tw-block tw-text-red-600">Heating </b> Therapy
+          </div>
+          <div class="tw-text-lg tw-text-gray-600">
+            The Pinnacle 5D DuoFlex AI applies advanced heating technology to
+            provide targeted warmth to the
+            <b class="tw-brightness-50 tw-contrast-150"
+              >back, lumbar and seat heating as well as knee heating</b
+            >, easing muscle tension and enhancing overall relaxation.
+            <div
+              class="tw-mt-10 tw-text-xs tw-font-light tw-italic tw-opacity-75"
+            >
+              *The heating pads provide warmth in the range of approximately 75
+              - 83°F
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="tw-mb-20 tw-grid tw-items-center lg:tw-mb-40 lg:tw-grid-cols-2 lg:tw-px-10"
+      >
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/18.PinnacleDuoFlex_Footroller.webp"
+          alt="PinnacleDuoFlex_Footroller"
+          class="lg:tw-rounded-3xl lg:tw-shadow-lg"
+        />
+        <div class="tw-space-y-4 lg:tw-p-10">
+          <div class="tw-pt-4 tw-text-4xl tw-font-semibold tw-uppercase">
+            <b class="tw-block tw-text-blue-600">Foot Rollers </b>
+            & Side Calf <b class="tw-block tw-text-blue-600">Scrapers</b>
+          </div>
+          <div class="tw-text-lg tw-text-gray-600">
+            The Pinnacle 5D DuoFlex AI is uniquely designed with innovative
+            <b class="tw-brightness-50 tw-contrast-150">dual foot rollers</b>
+            and kneading calf scrapers positioned on both the back and sides,
+            making it the only chair in the market with this advanced
+            configuration. This combination delivers an exceptionally relaxing
+            and deeply comforting calf massage experience unmatched by other
+            models.
+          </div>
+        </div>
+      </div>
+      <div
+        class="tw-mb-20 tw-mr-auto tw-overflow-hidden lg:tw-rounded-3xl lg:tw-px-10"
+      >
+        <div
+          class="desktop-only-header tw-text-4xl tw-font-semibold tw-uppercase lg:tw-p-4 lg:tw-text-center"
+        >
+          <b class="tw-block tw-text-blue-600">4 customized monster</b>
+          3D surround sound speakers
+        </div>
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/19.PinnacleDuoFlex_Speaker.webp"
+          alt="PinnacleDuoFlex_Speaker"
+          class="lg:tw-rounded-3xl lg:tw-shadow-lg"
+        />
+        <div
+          class="tw-mx-auto tw-space-y-4 tw-pt-4 lg:tw-space-y-0 lg:tw-p-10 lg:tw-text-center"
+        >
+          <div
+            class="mobile-only-header tw-text-4xl tw-font-semibold tw-uppercase lg:tw-p-4 lg:tw-text-center"
+          >
+            <b class="tw-block tw-text-blue-600">4 customized monster</b>
+            3D surround sound speakers
+          </div>
+          <div class="tw-mx-auto tw-text-lg tw-text-gray-600">
+            Equipped with the cutting-edge audio technology and high-fidelity
+            components, the
+            <b class="tw-brightness-50 tw-contrast-150">Monster speakers</b>
+            produce crisp, lifelike audio that envelops you in the nuances of
+            your music, movies, or games. Boasting a robust power output and
+            extensive dynamic range, these speakers create an expansive
+            soundstage and deliver impactful bass that lets you experience the
+            raw power of music and the intensity of emotion.
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="tw-mb-20 tw-grid tw-items-center lg:tw-mb-40 lg:tw-grid-cols-2 lg:tw-px-10"
+      >
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/20.PinnacleDuoFlex_Touchscreen.webp"
+          alt="PinnacleDuoFlex_Touchscreen"
+          class="lg:tw-rounded-3xl lg:tw-shadow-lg"
+        />
+        <div class="tw-space-y-4 tw-pt-4 lg:tw-p-10">
+          <div class="tw-text-4xl tw-font-semibold tw-uppercase">
+            <b class="tw-block tw-text-blue-600">12.3” HD Touch </b>
+            Screen controller
+          </div>
+          <div class="tw-text-lg tw-text-gray-600">
+            With the industry-leading touch screen, a higher level of
+            interactivity is provided, allowing users to take greater control of
+            their massage experience.
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="tw-mb-20 tw-grid tw-items-center lg:tw-mb-40 lg:tw-grid-cols-2 lg:tw-px-10"
+      >
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/21.PinnacleDuoFlex_QuickAccess.webp"
+          alt="PinnacleDuoFlex_QuickAccess"
+          class="lg:tw-order-2 lg:tw-rounded-3xl lg:tw-shadow-lg"
+        />
+        <div class="tw-space-y-4 tw-pt-4 lg:tw-p-10">
+          <div class="tw-text-4xl tw-font-semibold tw-uppercase">
+            <b class="tw-block tw-text-blue-600">Smart dial & </b>
+            Quick Access Keys
+          </div>
+          <div class="tw-text-lg tw-text-gray-600">
+            Utilize the quick access control for immediate operation, adjust the
+            reclining settings of your chair, and enjoy a quick auto massage
+            program. The intelligent dial facilitates swift power on/off
+            functionality for the chair, and enables you to tweak the intensity
+            of the back massage instantly by turning it clockwise for deeper
+            pressure or counterclockwise for a softer touch.
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="tw-mb-20 tw-grid tw-items-center lg:tw-mb-40 lg:tw-grid-cols-2 lg:tw-px-10"
+      >
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/22.PinnacleDuoFlex_Wireless.webp"
+          alt="PinnacleDuoFlex_Wireless"
+          class="lg:tw-rounded-3xl lg:tw-shadow-lg"
+        />
+        <div class="tw-space-y-4 tw-pt-4 lg:tw-p-10">
+          <div class="tw-text-4xl tw-font-semibold tw-uppercase">
+            <b class="tw-block tw-text-blue-600">Type C port &</b>
+
+            wireless charger
+          </div>
+          <div class="tw-text-lg tw-text-gray-600">
+            The Pinnacle 5D DuoFlex AI helps recharge the mobile devices by the
+            wireless charger and Type C port while enjoying a relaxing massage.
+            So users can stay connected to the world and never run out of power.
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="tw-mb-20 tw-grid tw-items-center lg:tw-mb-40 lg:tw-grid-cols-2 lg:tw-px-10"
+      >
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/23.PinnacleDuoFlex_Headrest.webp"
+          alt="PinnacleDuoFlex_Headrest"
+          class="lg:tw-order-2 lg:tw-rounded-3xl lg:tw-shadow-lg"
+        />
+        <div class="tw-space-y-4 tw-pt-4 lg:tw-p-10">
+          <div class="tw-text-4xl tw-font-semibold tw-uppercase">
+            <b class="tw-block tw-text-blue-600">Removable </b>
+            Headrest
+          </div>
+          <div class="tw-text-lg tw-text-gray-600">
+            In order to have the best massage for the chair, the Pinnacle 5D
+            DuoFlex AI comes with a removable pillow. Before massage, users
+            remove the pillow and sit as far back as they can in the seat to get
+            a customized and better shoulder detection.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tw-mb-40 lg:tw-mb-10 lg:tw-p-10">
+      <div
+        class="tw-mb-10 tw-text-center tw-text-4xl tw-font-semibold tw-uppercase lg:tw-p-10"
+      >
+        <b class="tw-text-blue-600"> 18 Auto </b>
+        Massage programs
+      </div>
+      <div
+        class="tw-grid tw-gap-20 tw-gap-x-40 tw-uppercase tw-text-gray-600 lg:tw-grid-cols-2"
+      >
+        <div class="tw-space-y-4">
+          <div class="tw-text-xl tw-font-semibold tw-italic tw-leading-none">
+            Basic <br />
+            Themes
+          </div>
+          <div class="tw-grid tw-grid-cols-3">
+            <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/24.PinnacleDuoFlex_DemoFull_Body.webp"
+                alt="PinnacleDuoFlex_DemoFull_Body"
+                class="tw-w-20"
+              />
+              <div class="tw-text-center">
+                Demo Full <br />
+                Body
+              </div>
+            </div>
+            <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/25.PinnacleDuoFlex_Shiatsu.webp"
+                alt="PinnacleDuoFlex_Shiatsu"
+                class="tw-w-20"
+              />
+              <div class="tw-text-center">SHIATSU</div>
+            </div>
+            <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/26.PinnacleDuoFlex_Women_sHealth.webp"
+                alt="PinnacleDuoFlex_Women_sHealth"
+                class="tw-w-20"
+              />
+              <div class="tw-text-center">women’s Health</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tw-space-y-4">
+          <div class="tw-text-xl tw-font-semibold tw-italic tw-leading-none">
+            Health <br />
+            care
+          </div>
+          <div class="tw-grid tw-grid-cols-3">
+            <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/27.PinnacleDuoFlex_DemoLowerBody.webp"
+                alt="PinnacleDuoFlex_DemoLowerBody"
+                class="tw-w-20"
+              />
+              <div class="tw-text-center">
+                Demo Lower <br />
+                Body
+              </div>
+            </div>
+            <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/28.PinnacleDuoFlex_JointCare.webp"
+                alt="PinnacleDuoFlex_JointCare"
+                class="tw-w-20"
+              />
+              <div class="tw-text-center">Joint Care</div>
+            </div>
+            <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/29.PinnacleDuoFlex_Extension.webp"
+                alt="PinnacleDuoFlex_Extension"
+                class="tw-w-20"
+              />
+              <div class="tw-text-center">Extension</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tw-space-y-4">
+          <div class="tw-text-xl tw-font-semibold tw-italic tw-leading-none">
+            Target <br />
+            Parts
+          </div>
+          <div class="tw-grid tw-grid-cols-3">
+            <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/30.PinnacleDuoFlex_Neck_Shoulder.webp"
+                alt="PinnacleDuoFlex_Neck_Shoulder"
+                class="tw-w-20"
+              />
+              <div class="tw-text-center">
+                NECK & <br />
+                SHOULDER
+              </div>
+            </div>
+            <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/31.PinnacleDuoFlex_Waist_Leg.webp"
+                alt="PinnacleDuoFlex_Waist_Leg"
+                class="tw-w-20"
+              />
+              <div class="tw-text-center">
+                Waist & <br />
+                Leg
+              </div>
+            </div>
+            <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/32.PinnacleDuoFlex_LowerBack.webp"
+                alt="PinnacleDuoFlex_LowerBack"
+                class="tw-w-20"
+              />
+              <div class="tw-text-center">
+                Lower <br />
+                BACK
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tw-space-y-4">
+          <div class="tw-text-xl tw-font-semibold tw-italic tw-leading-none">
+            VIP <br />
+            Massage
+          </div>
+          <div class="tw-grid tw-grid-cols-3">
+            <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/33.PinnacleDuoFlex_BodyCirculation.webp"
+                alt="PinnacleDuoFlex_BodyCirculation"
+                class="tw-w-20"
+              />
+              <div class="tw-text-center">
+                Body <br />
+                Circulation
+              </div>
+            </div>
+            <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/34.PinnacleDuoFlex_DeepTissue.webp"
+                alt="PinnacleDuoFlex_DeepTissue"
+                class="tw-w-20"
+              />
+              <div class="tw-text-center">
+                Deep <br />
+                Tissue
+              </div>
+            </div>
+            <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/35.PinnacleDuoFlex_ThaiStretch.webp"
+                alt="PinnacleDuoFlex_ThaiStretch"
+                class="tw-w-20"
+              />
+              <div class="tw-text-center">
+                Thai <br />
+                Stretch
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tw-space-y-4">
+          <div class="tw-text-xl tw-font-semibold tw-italic tw-leading-none">
+            personal <br />
+            specials
+          </div>
+          <div class="tw-grid tw-grid-cols-3">
+            <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/36.PinnacleDuoFlex_MorningCare.webp"
+                alt="PinnacleDuoFlex_MorningCare"
+                class="tw-w-20"
+              />
+              <div class="tw-text-center">
+                Morning <br />
+                Care
+              </div>
+            </div>
+            <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/37.PinnacleDuoFlex_MiddayCare.webp"
+                alt="PinnacleDuoFlex_MiddayCare"
+                class="tw-w-20"
+              />
+              <div class="tw-text-center">
+                Mid Day <br />
+                care
+              </div>
+            </div>
+            <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/38.PinnacleDuoFlex_NightCare.webp"
+                alt="PinnacleDuoFlex_NightCare"
+                class="tw-w-20"
+              />
+              <div class="tw-text-center">night care</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tw-space-y-4">
+          <div class="tw-text-xl tw-font-semibold tw-italic tw-leading-none">
+            Relaxation
+          </div>
+          <div class="tw-grid tw-grid-cols-3">
+            <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/39.PinnacleDuoFlex_Relax.webp"
+                alt="PinnacleDuoFlex_Relax"
+                class="tw-w-20"
+              />
+              <div class="tw-text-center">Relax</div>
+            </div>
+            <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/40.PinnacleDuoFlex_Men_sHealth.webp"
+                alt="PinnacleDuoFlex_Men_sHealth"
+                class="tw-w-20"
+              />
+              <div class="tw-text-center">Men’s Health</div>
+            </div>
+            <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/41.PinnacleDuoFlex_Recover.webp"
+                alt="PinnacleDuoFlex_Recover"
+                class="tw-w-20"
+              />
+              <div class="tw-text-center">Recover</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tw-mb-40 lg:tw-mb-10 lg:tw-p-10">
+      <div
+        class="tw-mb-10 tw-text-center tw-text-4xl tw-font-semibold tw-uppercase lg:tw-p-10"
+      >
+        <b class="tw-block tw-text-blue-600"> upper Mechanism</b>
+        12 manual massage modes
+      </div>
+      <div
+        class="tw-grid tw-grid-cols-3 tw-gap-4 tw-gap-y-10 tw-uppercase tw-text-gray-600 lg:tw-grid-cols-6"
+      >
+        <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/42.PinnacleDuoFlex_Kneading.webp"
+            alt="PinnacleDuoFlex_Kneading"
+            class="tw-w-20"
+          />
+          <div class="tw-text-center">KNEADING</div>
+        </div>
+        <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/43.PinnacleDuoFlex_Upper_Shiatsu.webp"
+            alt="PinnacleDuoFlex_Upper_Shiatsu"
+            class="tw-w-20"
+          />
+          <div class="tw-text-center">SHIATSU</div>
+        </div>
+        <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/44.PinnacleDuoFlex_Upper_Swedish.webp"
+            alt="PinnacleDuoFlex_Upper_Swedish"
+            class="tw-w-20"
+          />
+          <div class="tw-text-center">SWEDISH</div>
+        </div>
+        <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/45.PinnacleDuoFlex_Upper_Tapping.webp"
+            alt="PinnacleDuoFlex_Upper_Tapping"
+            class="tw-w-20"
+          />
+          <div class="tw-text-center">TAPPING</div>
+        </div>
+        <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/46.PinnacleDuoFlex_Upper_Clapping.webp"
+            alt="PinnacleDuoFlex_Upper_Clapping"
+            class="tw-w-20"
+          />
+          <div class="tw-text-center">CLAPPING</div>
+        </div>
+        <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/47.PinnacleDuoFlex_Upper_Rolling.webp"
+            alt="PinnacleDuoFlex_Upper_Rolling"
+            class="tw-w-20"
+          />
+          <div class="tw-text-center">ROLLING</div>
+        </div>
+
+        <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/48.PinnacleDuoFlex_Upper_Scraping.webp"
+            alt="PinnacleDuoFlex_Upper_Scraping"
+            class="tw-w-20"
+          />
+          <div class="tw-text-center">SCRAPING</div>
+        </div>
+        <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/49.PinnacleDuoFlex_Upper_Pressing.webp"
+            alt="PinnacleDuoFlex_Upper_Pressing"
+            class="tw-w-20"
+          />
+          <div class="tw-text-center">PRESSING</div>
+        </div>
+        <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/50.PinnacleDuoFlex_Upper_Pointing.webp"
+            alt="PinnacleDuoFlex_Upper_Pointing"
+            class="tw-w-20"
+          />
+          <div class="tw-text-center">POINTING</div>
+        </div>
+        <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/51.PinnacleDuoFlex_Upper_Soothing.webp"
+            alt="PinnacleDuoFlex_Upper_Soothing"
+            class="tw-w-20"
+          />
+          <div class="tw-text-center">SOOTHING</div>
+        </div>
+        <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/52.PinnacleDuoFlex_Upper_Dialing.webp"
+            alt="PinnacleDuoFlex_Upper_Dialing"
+            class="tw-w-20"
+          />
+          <div class="tw-text-center">DIALING</div>
+        </div>
+        <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/53.PinnacleDuoFlex_Upper_Knocking.webp"
+            alt="PinnacleDuoFlex_Upper_Knocking"
+            class="tw-w-20"
+          />
+          <div class="tw-text-center">KNOCKING</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tw-mb-20 lg:tw-mb-40 lg:tw-p-10">
+      <div
+        class="tw-mb-10 tw-text-center tw-text-4xl tw-font-semibold tw-uppercase lg:tw-p-10"
+      >
+        <b class="tw-block tw-text-blue-600"> Lower Mechanism</b>
+        7 manual massage modes
+      </div>
+      <div
+        class="tw-mx-auto tw-flex tw-flex-wrap tw-justify-center tw-gap-10 tw-uppercase tw-text-gray-600 lg:tw-w-1/2"
+      >
+        <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/54.PinnacleDuoFlex_Lower_Kneading.webp"
+            alt="PinnacleDuoFlex_Lower_Kneading"
+            class="tw-w-20"
+          />
+          <div class="tw-text-center">KNEADING</div>
+        </div>
+        <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/55.PinnacleDuoFlex_Lower_Shiatsu.webp"
+            alt="PinnacleDuoFlex_Lower_Shiatsu"
+            class="tw-w-20"
+          />
+          <div class="tw-text-center">SHIATSU</div>
+        </div>
+        <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/56.PinnacleDuoFlex_Lower_Swedish.webp"
+            alt="PinnacleDuoFlex_Lower_Swedish"
+            class="tw-w-20"
+          />
+          <div class="tw-text-center">SWEDISH</div>
+        </div>
+        <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/57.PinnacleDuoFlex_Lower_Tapping.webp"
+            alt="PinnacleDuoFlex_Lower_Tapping"
+            class="tw-w-20"
+          />
+          <div class="tw-text-center">TAPPING</div>
+        </div>
+        <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/58.PinnacleDuoFlex_Lower_Clapping.webp"
+            alt="PinnacleDuoFlex_Lower_Clapping"
+            class="tw-w-20"
+          />
+          <div class="tw-text-center">CLAPPING</div>
+        </div>
+        <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/59.PinnacleDuoFlex_Lower_Rolling.webp"
+            alt="PinnacleDuoFlex_Lower_Rolling"
+            class="tw-w-20"
+          />
+          <div class="tw-text-center">ROLLING</div>
+        </div>
+
+        <div class="tw-flex tw-flex-col tw-items-center tw-space-y-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/60.PinnacleDuoFlex_Lower_Scrapping.webp"
+            alt="PinnacleDuoFlex_Lower_Scrapping"
+            class="tw-w-20"
+          />
+          <div class="tw-text-center">SCRAPING</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pp-desktop-black tw-mb-40 tw-py-20">
+      <div class="tw-mb-20 tw-gap-10 lg:tw-mb-10">
+        <div
+          class="desktop-only-header tw-text-4xl tw-font-semibold tw-uppercase lg:tw-p-4 lg:tw-text-center lg:tw-text-white"
+        >
+          <b class="tw-block tw-text-blue-600">Intelligent</b> off-line Voice
+          control
+        </div>
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/61.PinnacleDuoFlex_VoiceControl.webp"
+          alt="PinnacleDuoFlex_VoiceControl"
+          class=""
+        />
+        <div
+          class="mobile-only-header tw-pt-4 tw-text-4xl tw-font-semibold tw-uppercase lg:tw-text-center lg:tw-text-white"
+        >
+          <b class="tw-block tw-text-blue-600">Intelligent</b> off-line Voice
+          control
+        </div>
+        <div
+          class="tw-pt-4 tw-text-lg tw-text-gray-600 lg:tw-p-10 lg:tw-text-center lg:tw-text-gray-300"
+        >
+          The Pinnacle 5D DuoFlex AI is designed with care, providing you with
+          the friendly voice control so that you can start the massage with your
+          hands free. And when you
+          <b class="tw-brightness-50 lg:tw-brightness-150">speak ‘Power On’</b>,
+          the chair will respond by an intelligent and quick customized
+          switch-on sound.
+        </div>
+      </div>
+
+      <div
+        class="tw-mb-20 tw-grid tw-items-center lg:tw-grid-cols-2 lg:tw-px-10"
+      >
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/62.PinnacleDuoFlex_WoodArmrest.webp"
+          alt="PinnacleDuoFlex_WoodArmrest"
+          class="lg:tw-rounded-3xl lg:tw-shadow-lg"
+        />
+        <div class="tw-space-y-4 tw-pt-4 lg:tw-p-10">
+          <div
+            class="tw-text-4xl tw-font-semibold tw-uppercase lg:tw-text-white"
+          >
+            <b class="tw-text-blue-600">Exquisite </b> wood <br />
+            grain of armrest
+          </div>
+          <div class="tw-text-lg tw-text-gray-600 lg:tw-text-gray-300">
+            Different from most of the chairs in the market, the Pinnacle 5D
+            DuoFlex AI focus more on designs and pay more attention on choosing
+            delicate materials. Equipped with wood grain pattern on both
+            armrests, it gives users an unprecedented visual impact enjoyment.
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="tw-mb-20 tw-grid tw-items-center lg:tw-grid-cols-2 lg:tw-px-10"
+      >
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/63.PinnacleDuoFlex_AppControl.webp"
+          alt="PinnacleDuoFlex_AppControl"
+          class="lg:tw-order-2 lg:tw-rounded-3xl lg:tw-shadow-lg"
+        />
+        <div class="tw-space-y-4 tw-pt-4 lg:tw-p-10">
+          <div
+            class="tw-text-4xl tw-font-semibold tw-uppercase lg:tw-text-white"
+          >
+            <b class="tw-block tw-text-blue-600"> Convenient Phone </b>
+
+            App control
+          </div>
+          <div class="tw-text-lg tw-text-gray-600 lg:tw-text-gray-300">
+            The Pinnacle 5D DuoFlex AI can be also controlled via a phone APP,
+            offering great convenience. You have to go to Google Store to search
+            <b class="tw-brightness-50 lg:tw-brightness-150"
+              >‘Osaki Home’ APP</b
+            >
+            and download it in your phone. Then enter the ‘Osaki Home’ APP to
+            turn on the scanning window to scan the QR code showing in the
+            ‘Settings’ page on the controller and bind it the connect to APP.
+            And you can operate the chair through your phone APP conveniently.
+          </div>
+        </div>
+      </div>
+      <div
+        class="tw-mb-20 tw-grid tw-items-center lg:tw-grid-cols-2 lg:tw-px-10"
+      >
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/64.PinnacleDuoFlex_YouTube.webp"
+          alt="PinnacleDuoFlex_YouTube"
+          class="lg:tw-rounded-3xl lg:tw-shadow-lg"
+        />
+        <div class="tw-space-y-4 tw-pt-4 lg:tw-p-10">
+          <div
+            class="tw-text-4xl tw-font-semibold tw-uppercase lg:tw-text-white"
+          >
+            <b class="tw-block tw-text-blue-600"> Youtube </b>
+            Entertainment
+          </div>
+          <div class="tw-text-lg tw-text-gray-600 lg:tw-text-gray-300">
+            When users having fun with the chair, they can at the same time
+            watch YouTube movies, TV plays and other videos through the
+            controller.
+          </div>
+        </div>
+      </div>
+
+      <div class="tw-mb-20 tw-gap-10 lg:tw-mb-10">
+        <div
+          class="desktop-only-header tw-text-4xl tw-font-semibold tw-uppercase lg:tw-p-4 lg:tw-text-center lg:tw-text-white"
+        >
+          <b class="tw-text-blue-600">negative</b>
+          Oxygen <br />
+          Ions Aromatherapy
+        </div>
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/65.PinnacleDuoFlex_Aromatherapy.webp"
+          alt="PinnacleDuoFlex_Aromatherapy"
+          class=""
+        />
+        <div
+          class="mobile-only-header tw-pt-4 tw-text-4xl tw-font-semibold tw-uppercase lg:tw-text-center lg:tw-text-white"
+        >
+          <b class="tw-text-blue-600">negative</b>
+          Oxygen <br />
+          Ions Aromatherapy
+        </div>
+        <div
+          class="tw-pt-4 tw-text-lg tw-text-gray-600 lg:tw-p-10 lg:tw-text-center lg:tw-text-gray-300"
+        >
+          Upgrade your relaxation with the Pinnacle 5D DuoFlex AI’s
+          aromatherapy, offering Fresh Summer Fruits, Spring Serenade, and
+          Morning Breeze scents. Each pod lasts 1.5 months, enhancing your
+          session. Choose your favorite and enjoy a soothing, invigorating aroma
+          during your massage.
+        </div>
+      </div>
+
+      <div class="tw-mb-20 tw-gap-10">
+        <div
+          class="desktop-only-header tw-text-4xl tw-font-semibold tw-uppercase lg:tw-p-4 lg:tw-text-center lg:tw-text-white"
+        >
+          Automatic Extendable Footrest <br />
+          &
+          <b class="tw-text-blue-600">Safety sensors</b>
+        </div>
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/66.PinnacleDuoFlex_SafteySensor.webp"
+          alt="PinnacleDuoFlex_SafteySensor"
+          class=""
+        />
+        <div
+          class="mobile-only-header tw-pt-4 tw-text-4xl tw-font-semibold tw-uppercase lg:tw-text-center lg:tw-text-white"
+        >
+          Automatic Extendable Footrest <br />
+          &
+          <b class="tw-text-blue-600">Safety sensors</b>
+        </div>
+        <div
+          class="tw-pt-4 tw-text-lg tw-text-gray-600 lg:tw-p-10 lg:tw-text-center lg:tw-text-gray-300"
+        >
+          When you turn on ‘Safety Sensors’ in the ‘Settings’ page through the
+          controller, a foreign object detected around the footrest area and
+          side panels of the Pinnacle 5D DuoFlex AI, a pop-up warning will show
+          in the controller to remind you to carefully check around. And after
+          your thoroughly and carefully inspected and cleared, you can press
+          ‘Clear’ button to continue your massage. And Pinnacle 5D DuoFlex AI's
+          <b class="tw-brightness-50 lg:tw-brightness-150"
+            >automatic extendable footrest extends up to 7.1 inches</b
+          >, providing personalized comfort and optimal support for every user.
+        </div>
+      </div>
+
+      <div class="tw-mb-20">
+        <div
+          class="tw-mb-20 tw-grid tw-items-center lg:tw-grid-cols-2 lg:tw-px-10"
+        >
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/67.PinnacleDuoFlex_LED.webp"
+            alt="PinnacleDuoFlex_LED"
+            class="lg:tw-order-2 lg:tw-rounded-3xl lg:tw-shadow-lg"
+          />
+          <div class="tw-space-y-4 tw-pt-4 lg:tw-p-10">
+            <div
+              class="tw-text-4xl tw-font-semibold tw-uppercase lg:tw-text-white"
+            >
+              <b class="tw-text-blue-600"> LED </b>
+              Lighting
+            </div>
+            <div class="tw-text-lg tw-text-gray-600 lg:tw-text-gray-300">
+              With 7 single LED lights and 1 breathing rainbow LED light on each
+              side, the Pinnacle 5D DuoFlex AI helps to create a relaxing
+              atmosphere and provides unique massage experience. Also, you can
+              see the chair’s unique logo light on both lower sides which
+              presents a more friendly and cozy atmosphere.
+            </div>
+          </div>
+        </div>
+        <div
+          class="tw-col-span-full tw-hidden tw-justify-center tw-gap-10 tw-text-center tw-text-white lg:tw-flex"
+        >
+          <div class="tw-space-y-2">
+            <div
+              class="tw-aspect-square tw-w-16 tw-rounded-full"
+              style="background: white"
+            ></div>
+            <div>WHITE</div>
+          </div>
+
+          <div class="tw-space-y-2">
+            <div
+              class="tw-aspect-square tw-w-16 tw-rounded-full"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  oklab(0.96 -0.02 0.1),
+                  oklab(0.84 0.01 0.17)
+                );
+              "
+            ></div>
+            <div>YELLOW</div>
+          </div>
+
+          <div class="tw-space-y-2">
+            <div
+              class="tw-aspect-square tw-w-16 tw-rounded-full"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  oklab(0.75 -0.09 -0.13),
+                  oklab(0.5 -0.03 -0.26)
+                );
+              "
+            ></div>
+            <div>BLUE</div>
+          </div>
+
+          <div class="tw-space-y-2">
+            <div
+              class="tw-aspect-square tw-w-16 tw-rounded-full"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  oklab(0.78 0.07 0.15),
+                  oklab(0.63 0.22 0.13)
+                );
+              "
+            ></div>
+            <div>RED</div>
+          </div>
+
+          <div class="tw-space-y-2">
+            <div
+              class="tw-aspect-square tw-w-16 tw-rounded-full"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  oklab(0.9 -0.23 0.18) 0%,
+                  oklab(0.75 -0.23 0.18) 100%
+                );
+              "
+            ></div>
+            <div>GREEN</div>
+          </div>
+
+          <div class="tw-space-y-2">
+            <div
+              class="tw-aspect-square tw-w-16 tw-rounded-full"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  oklab(0.93 -0.15 -0.04) 0%,
+                  oklab(0.7 -0.15 -0.04) 100%
+                );
+              "
+            ></div>
+            <div>CYAN</div>
+          </div>
+
+          <div class="tw-space-y-2">
+            <div
+              class="tw-aspect-square tw-w-16 tw-rounded-full"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  oklab(0.6 0.2 -0.23),
+                  oklab(0.51 0.09 -0.28)
+                );
+              "
+            ></div>
+            <div>PURPLE</div>
+          </div>
+          <div class="tw-space-y-2">
+            <div
+              class="tw-aspect-square tw-w-16 tw-rounded-full"
+              style="
+                background:
+                  radial-gradient(
+                    circle at 50% 45%,
+                    oklab(0.9 -0.18 0.18) 0%,
+                    oklab(0.9 -0.18 0.18) 5%,
+                    transparent 70%
+                  ),
+                  conic-gradient(
+                    from 0turn,
+                    oklab(0.78 0.24 0.1),
+                    oklab(0.88 0.14 0.1),
+                    oklab(0.95 -0.02 0.18),
+                    oklab(0.88 -0.2 0.15),
+                    oklab(0.88 -0.15 -0.02),
+                    oklab(0.65 -0.02 -0.3),
+                    oklab(0.72 0.22 -0.16),
+                    oklab(0.78 0.24 0.1)
+                  );
+              "
+            ></div>
+            <div>RAINBOW</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tw-gap-10 lg:tw-mb-10">
+        <div
+          class="desktop-only-header tw-text-4xl tw-font-semibold tw-uppercase lg:tw-p-4 lg:tw-text-center lg:tw-text-white"
+        >
+          Phone screen
+          <b class="tw-text-blue-600">Mirroring</b>
+          on the controller
+        </div>
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/68.PinnacleDuoFlex_MirroringConrol.webp"
+          alt="PinnacleDuoFlex_MirroringConrol"
+          class=""
+        />
+        <div
+          class="mobile-only-header tw-pt-4 tw-text-4xl tw-font-semibold tw-uppercase lg:tw-text-center lg:tw-text-white"
+        >
+          Phone screen
+          <b class="tw-text-blue-600">Mirroring</b>
+          on the controller
+        </div>
+        <div
+          class="tw-pt-4 tw-text-lg tw-text-gray-600 lg:tw-p-10 lg:tw-text-center lg:tw-text-gray-300"
+        >
+          The Pinnacle 5D DuoFlex AI has phone screen mirroring function. Users
+          should make sure their phone support this function. And before using
+          the function, they need to connect the same network for both their
+          phone and controller. Then tap the screen mirroring function on the
+          phone to cast the screen to the chair’s controller. If users would
+          like to stop the function, they can tap ‘Stop Mirroring’ to exit it.
+        </div>
+      </div>
+    </div>
+
+    <div class="tw-mx-auto tw-mb-40 tw-grid tw-items-center lg:tw-grid-cols-2">
+      <div
+        class="tw-col-span-full tw-mb-10 tw-text-center tw-text-4xl tw-font-semibold tw-text-gray-700"
+      >
+        MINIMUM DOORWAY
+      </div>
+      <img
+        src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/69.PinnacleDuoFlex_MinimumDW.webp"
+        alt="PinnacleDuoFlex_MinimumDW"
+        class="tw-mx-auto tw-w-3/4"
+      />
+
+      <div class="tw-p-4 lg:tw-pl-10">
+        <div class="tw-mb-4 tw-grid tw-grid-cols-2">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/70.PinnacleDuoFlex_Box1.webp"
+            alt="PinnacleDuoFlex_Box1"
+          />
+          <img
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/71.PinnacleDuoFlex_Box2.webp"
+            alt="PinnacleDuoFlex_Box2"
+          />
+        </div>
+        <div class="tw-text-2xl tw-font-semibold tw-text-gray-700">
+          Measuring Guide
+        </div>
+        <ul class="tw-space-y-4 tw-pl-4 tw-text-gray-700">
+          <li>
+            Calculate the doorway width by subtracting 2 inches from the
+            smallest inner width of the door frame. (1 / 2 inch from each side)
+          </li>
+          <li>Please use a standard measuring tape to measure the doorway.</li>
+          <li>
+            If the door cannot be fully opened, open it as much as possible and
+            measure the width from the edge of the door hinge.
+          </li>
+          <li>
+            If there is a rounded curve on the wall, calculate the inner width
+            based on the most protruding point of the wall.
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tw-mb-40">
+      <div
+        class="tw-p-10 tw-text-center tw-text-4xl tw-font-bold tw-text-black lg:tw-text-5xl"
+      >
+        Dimensions
+      </div>
+      <div
+        class="tw-grid tw-items-center tw-justify-center tw-gap-10 lg:tw-grid-cols-2"
+      >
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/72.PinnacleDuoFlex_DimensionFront.webp"
+          alt="PinnacleDuoFlex_DimensionFront"
+          class="tw-min-w-0 tw-px-10 lg:tw-h-[30rem] lg:tw-px-0"
+        />
+        <img
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/73.PinnacleDuoFlex_DimensionSide.webp"
+          alt="PinnacleDuoFlex_DimensionSide"
+          class="tw-min-w-0 lg:tw-h-[30rem]"
+        />
+      </div>
+    </div>
+
+    <section>
+      <div
+        class="tw-p-10 tw-text-center tw-text-3xl tw-font-bold md:tw-text-4xl lg:tw-text-5xl"
+      >
+        Specification
+      </div>
+      <div class="tw-text-xl tw-font-normal">
+        <div
+          class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 lg:tw-flex-row"
+        >
+          <div class="tw-w-64 tw-font-bold">Product Name</div>
+          <div>Pinnacle 5D DuoFlex AI</div>
+        </div>
+        <div
+          class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 lg:tw-flex-row"
+        >
+          <div class="tw-w-64 tw-shrink-0 tw-font-bold">User Manual</div>
+          <div class="tw-grid tw-w-full tw-grid-cols-2 tw-gap-2">
+            <a
+              class="!tw-text-red-500 !tw-no-underline"
+              href="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/Pinnacle_5D_manual_web2_dad49274-7eb3-4256-8bc2-4104a3768d7a.pdf?v=1781211576"
+              target="_blank"
+              >Download</a
+            >
+            <a
+              class="!tw-no-underline"
+              href="https://www.youtube.com/watch?v=d6LNyKo_fgY&feature=youtu.be"
+              target="_blank"
+              >Installation Video</a
+            >
+          </div>
+        </div>
+        <div
+          class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 md:tw-flex-row"
+        >
+          <div class="tw-w-64 tw-shrink-0 tw-font-bold">Power Supply</div>
+          <div>110 - 120V</div>
+        </div>
+        <div
+          class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 md:tw-flex-row"
+        >
+          <div class="tw-w-64 tw-shrink-0 tw-font-bold">Rate Frequency</div>
+          <div>50 / 60Hz</div>
+        </div>
+        <div
+          class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 md:tw-flex-row"
+        >
+          <div class="tw-w-64 tw-shrink-0 tw-font-bold">
+            Chair <br class="tw-hidden lg:tw-block" />
+            Dimensions <br />
+            (W x L x H)
+          </div>
+          <div class="tw-grid tw-w-full tw-gap-2 lg:tw-grid-cols-2">
+            <div>
+              <div class="tw-text-xl tw-font-bold">Upright</div>
+              <div>31.0" x 63.0" x 46.5"</div>
+            </div>
+            <div>
+              <div class="tw-text-xl tw-font-bold">Reclined</div>
+              <div>31.0" x 75" x 37.5"</div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 md:tw-flex-row"
+        >
+          <div class="tw-w-64 tw-shrink-0 tw-font-bold">Chair Weight</div>
+          <div>313.5 lb</div>
+        </div>
+        <div
+          class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 md:tw-flex-row"
+        >
+          <div class="tw-w-64 tw-shrink-0 tw-font-bold">Width</div>
+          <div class="tw-grid tw-w-full tw-grid-cols-2 tw-gap-2">
+            <div>
+              <div class="tw-text-xl tw-font-bold">Shoulder</div>
+              <div>22.5"</div>
+            </div>
+            <div>
+              <div class="tw-text-xl tw-font-bold">Seat</div>
+              <div>21.5"</div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 md:tw-flex-row"
+        >
+          <div class="tw-w-64 tw-shrink-0 tw-font-bold">Minimum Door Width</div>
+          <div class="tw-grid tw-w-full tw-grid-cols-2 tw-gap-2">
+            <div>31.0"</div>
+          </div>
+        </div>
+
+        <div
+          class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 md:tw-flex-row"
+        >
+          <div class="tw-w-64 tw-shrink-0 tw-font-bold">
+            User Maximum Weight
+          </div>
+          <div>280 lb</div>
+        </div>
+        <div
+          class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 md:tw-flex-row"
+        >
+          <div class="tw-w-64 tw-shrink-0 tw-font-bold">
+            Package <br class="tw-hidden lg:tw-block" />
+            Dimensions <br />
+            (W x L x H)
+          </div>
+          <div class="tw-grid tw-w-full tw-gap-2 lg:tw-grid-cols-2">
+            <div>
+              <div class="tw-text-xl tw-font-bold">Box 1</div>
+              <div>58.5" x 33.5" x 51.0"</div>
+            </div>
+            <div>
+              <div class="tw-text-xl tw-font-bold">Box 2</div>
+              <div>22.4" x 20.9" x 25"</div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 md:tw-flex-row"
+        >
+          <div class="tw-w-64 tw-shrink-0 tw-font-bold">Package Weight</div>
+          <div class="tw-grid tw-w-full tw-gap-2 lg:tw-grid-cols-2">
+            <div>
+              <div class="tw-text-xl tw-font-bold">Box 1</div>
+              <div>304.7 lb</div>
+            </div>
+            <div>
+              <div class="tw-text-xl tw-font-bold">Box 2</div>
+              <div>66.1 lb</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+<script>
+  ;(function setupSignatureCarousel() {
+    const overview = document.getElementById("signature-section1")
+    const section = document.getElementById("signature-section2")
+    const track = document.getElementById("signature-slides")
+    const tabs = [...section.querySelectorAll(".signature-feature-nav a")]
+    const slides = tabs.map((tab) => document.getElementById(tab.hash.slice(1)))
+    const controls = section.querySelectorAll("[data-signature-step]")
+    const status = section.querySelector(".signature-status")
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)")
+    let activeIndex = -1
+    let swipeStart = null
+
+    function selectSlide(index) {
+      if (activeIndex === index) return
+
+      activeIndex = index
+      slides.forEach((slide, slideIndex) => {
+        const isActive = slideIndex === index
+        slide.hidden = !isActive
+        if (isActive) tabs[slideIndex].setAttribute("aria-current", "true")
+        else tabs[slideIndex].removeAttribute("aria-current")
+      })
+      status.textContent = `${tabs[index].textContent.trim()}, ${index + 1} of ${slides.length}.`
+    }
+
+    function selectFromHash(hash) {
+      const index = tabs.findIndex((tab) => tab.hash === hash)
+      selectSlide(Math.max(0, index))
+    }
+
+    function setHash(hash, method) {
+      if (window.location.hash !== hash) {
+        window.history[method](window.history.state, "", hash)
+      }
+    }
+
+    function stepSlide(step, fromIndex = activeIndex) {
+      selectSlide((fromIndex + step + slides.length) % slides.length)
+      setHash(tabs[activeIndex].hash, "replaceState")
+    }
+
+    const links = [...overview.querySelectorAll(".signature-card"), ...tabs]
+    links.forEach((link) => {
+      link.addEventListener("click", (event) => {
+        if (
+          event.defaultPrevented ||
+          event.button !== 0 ||
+          event.metaKey ||
+          event.ctrlKey ||
+          event.shiftKey ||
+          event.altKey
+        ) {
+          return
+        }
+
+        event.preventDefault()
+        selectFromHash(link.hash)
+        setHash(link.hash, "pushState")
+
+        if (overview.contains(link)) {
+          section.focus({ preventScroll: true })
+          section.scrollIntoView({
+            behavior: reducedMotion.matches ? "instant" : "smooth",
+          })
+        }
+      })
+    })
+
+    controls.forEach((control) => {
+      control.hidden = false
+      control.addEventListener("click", () => {
+        stepSlide(Number(control.dataset.signatureStep))
+      })
+    })
+
+    section.addEventListener("keydown", (event) => {
+      if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey)
+        return
+      if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return
+
+      event.preventDefault()
+      const focusedTab = tabs.indexOf(event.target)
+      const step = event.key === "ArrowLeft" ? -1 : 1
+      stepSlide(step, focusedTab < 0 ? activeIndex : focusedTab)
+      if (focusedTab >= 0) tabs[activeIndex].focus({ preventScroll: true })
+    })
+
+    track.addEventListener("pointerdown", (event) => {
+      if (event.pointerType === "touch" && event.isPrimary) {
+        swipeStart = { x: event.clientX, y: event.clientY }
+      }
+    })
+
+    track.addEventListener("pointerup", (event) => {
+      if (!swipeStart || event.pointerType !== "touch" || !event.isPrimary)
+        return
+
+      const dx = event.clientX - swipeStart.x
+      const dy = event.clientY - swipeStart.y
+      swipeStart = null
+      if (Math.abs(dx) >= 45 && Math.abs(dx) > Math.abs(dy)) {
+        stepSlide(dx < 0 ? 1 : -1)
+      }
+    })
+
+    track.addEventListener("pointercancel", () => {
+      swipeStart = null
+    })
+
+    selectFromHash(window.location.hash)
+    window.addEventListener("hashchange", () =>
+      selectFromHash(window.location.hash)
+    )
+  })()
+</script>
+
+<!-- Thumbnail Swatches Begin-->
+<script>
+  ;(function () {
+    const track = document.getElementById("slide-track")
+    const swatches = document.querySelectorAll(".swatch-button")
+    const prevBtn = document.getElementById("static-prev")
+    const nextBtn = document.getElementById("static-next")
+    const totalSlides = swatches.length
+    let currentIndex = 0
+
+    const slideWidth = () => track.clientWidth
+
+    const setActiveSwatch = (index) => {
+      swatches.forEach((s) => (s.style.outline = "none"))
+      swatches[index].style.outline = "3px solid #4299e1"
+      swatches[index].style.outlineOffset = "2px"
+    }
+
+    const scrollToSlide = (index) => {
+      currentIndex = index
+      track.scrollTo({ left: index * slideWidth(), behavior: "smooth" })
+      setActiveSwatch(index)
+    }
+
+    prevBtn.addEventListener("click", () => {
+      const next = (currentIndex - 1 + totalSlides) % totalSlides
+      scrollToSlide(next)
+    })
+
+    nextBtn.addEventListener("click", () => {
+      const next = (currentIndex + 1) % totalSlides
+      scrollToSlide(next)
+    })
+
+    swatches.forEach((swatch) => {
+      swatch.addEventListener("click", () => {
+        scrollToSlide(parseInt(swatch.dataset.index, 10))
+      })
+    })
+
+    // Update active swatch while user swipes
+    let raf = null
+    track.addEventListener("scroll", () => {
+      if (raf) cancelAnimationFrame(raf)
+      raf = requestAnimationFrame(() => {
+        const idx = Math.round(track.scrollLeft / slideWidth())
+        if (idx !== currentIndex) {
+          currentIndex = idx
+          setActiveSwatch(idx)
+        }
+      })
+    })
+
+    // Keep position correct on resize/orientation change
+    window.addEventListener("resize", () => {
+      track.scrollTo({ left: currentIndex * slideWidth() })
+    })
+
+    // Init
+    setActiveSwatch(0)
+  })()
+</script>
+<!-- Thumbnail Swatches End-->
