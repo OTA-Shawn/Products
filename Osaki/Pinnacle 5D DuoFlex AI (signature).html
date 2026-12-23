@@ -294,6 +294,62 @@
       line-height: 1.5;
     }
 
+    .signature-slide--split {
+      grid-template-areas: "copy artwork";
+      grid-template-columns: minmax(0, 39%) minmax(0, 1fr);
+      align-items: center;
+      min-height: 56.25cqw;
+      padding-block: clamp(36px, 5cqw, 80px);
+      padding-inline: 14% 9.4%;
+      color: #fff;
+    }
+
+    .signature-slide--split .signature-slide-copy {
+      display: block;
+      grid-area: copy;
+      align-self: center;
+      padding: 0;
+    }
+
+    .signature-slide--split h3 {
+      padding-right: 0;
+    }
+
+    .signature-slide--split p {
+      margin-top: 0.5em;
+    }
+
+    .signature-slide-copy .signature-slide-series {
+      margin: 0 0 clamp(12px, 1.45cqw, 28px);
+      font-size: clamp(0.6875rem, 0.94cqw, 1.125rem);
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      line-height: 1.4;
+      text-transform: uppercase;
+    }
+
+    #signature-duoflex h3 ~ p {
+      font-size: clamp(1rem, 1.15cqw, 1.375rem);
+      line-height: clamp(1.5em, 2.18cqw, 1.9em);
+    }
+
+    .signature-slide--split img {
+      grid-area: artwork;
+      aspect-ratio: auto;
+      object-fit: contain;
+    }
+
+    .signature-slide--image-left {
+      grid-template-areas: "artwork copy";
+      grid-template-columns: minmax(0, 53.25%) minmax(0, 1fr);
+      padding: 0;
+    }
+
+    .signature-slide--image-left .signature-slide-copy {
+      padding-block: clamp(36px, 5cqw, 80px);
+      padding-inline: 5.1cqw 14.5cqw;
+    }
+
     .signature-control {
       position: absolute;
       z-index: 2;
@@ -385,6 +441,15 @@
         grid-area: auto;
       }
 
+      .signature-slide--split {
+        grid-template-areas:
+          "copy"
+          "artwork";
+        grid-template-columns: minmax(0, 1fr);
+        min-height: 0;
+        padding: 0;
+      }
+
       .signature-slide .signature-slide-copy {
         grid-template-columns: 1fr;
         gap: 8px;
@@ -406,10 +471,20 @@
         object-position: center bottom;
       }
 
+      .signature-slide--split img {
+        aspect-ratio: 5 / 4;
+        object-position: center;
+      }
+
       .signature-control {
         top: auto;
         bottom: 25cqw;
         transform: translateY(50%);
+      }
+
+      .signature-carousel:has(.signature-slide--split:not([hidden]))
+        .signature-control {
+        bottom: 40cqw;
       }
     }
 
@@ -443,7 +518,7 @@
       <div class="signature-cards">
         <a class="signature-card" href="#signature-duoflex">
           <img
-            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/1.pinnacleLE_5D_4D.webp?v=1797611192"
+            src="https://cdn.shopify.com/s/files/1/0826/5472/4418/files/4.pinnacleLE_5D_4D_icon_7c674481-6535-4f1c-94f1-27fc4e41e551.webp?v=1798042984"
             alt=""
           />
           <span class="signature-card-copy">
@@ -484,7 +559,7 @@
             alt=""
           />
           <span class="signature-card-copy">
-            <strong>TriZone Calf Kneading</strong>
+            <strong>Triple-Roller Calf Scrapers</strong>
             <span class="signature-card-description">
               Flexible recline for a deeper stretch.
             </span>
@@ -505,8 +580,8 @@
       tabindex="-1"
     >
       <div class="signature-intro">
-        <p class="signature-eyebrow">Signature Technologies</p>
-        <h2 id="signature-technologies-title">Precision in Every Motion.</h2>
+        <p class="signature-eyebrow">Precision in Every Motion.</p>
+        <h2 id="signature-technologies-title">Signature Technologies</h2>
         <p class="signature-tagline">
           Advanced technology. Deeply personalized relief.
         </p>
@@ -526,24 +601,38 @@
         <div id="signature-slides" class="signature-slides">
           <article
             id="signature-duoflex"
-            class="signature-slide"
+            class="signature-slide signature-slide--split"
             aria-labelledby="signature-duoflex-title"
           >
             <div class="signature-slide-copy">
+              <p class="signature-slide-series">
+                Signature Series | Pinnacle DuoFlex
+              </p>
               <h3 id="signature-duoflex-title">
                 5D+4D DuoFlex <br />
                 Precision Mechanism
               </h3>
               <p>
-                The adaptive 5D pressure mechanism senses and adjusts to your
-                body’s needs for a personalized back massage. An air-powered 4D
-                mechanism delivers a consistent, deep massage to the glutes and
-                upper hamstrings.
+                A signature feature of Osaki’s flagship Pinnacle, the DuoFlex
+                Precision Mechanism pairs two dedicated massage systems. One
+                adapts to the contours of your back, while the other delivers
+                deeper, focused massage beneath the seat.
+              </p>
+              <p>
+                The adaptive 5D Upper mechanism senses contact pressure and
+                adjusts as it moves along your back. As the rollers pass over
+                areas with different contours, the mechanism responds to how
+                firmly they make contact, giving the massage a more tailored
+                feel.
+              </p>
+              <p>
+                The 4D Lower Mechanism in the seat delivers a smooth, humanlike
+                massage to the glutes and upper hamstrings.
               </p>
             </div>
             <img
-              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/4.pinnacleLE_5D_4D.webp?v=1797611192"
-              alt="Illustration of dual massage rollers beneath a reclining body"
+              src="https://cdn.shopify.com/s/files/1/0826/5472/4418/files/4.pinnacleLE_5D_4D.webp?v=1798042984"
+              alt="DuoFlex rail with upper and lower massage roller assemblies"
             />
           </article>
           <article
@@ -570,24 +659,28 @@
           </article>
           <article
             id="signature-trizone"
-            class="signature-slide signature-slide--photo tw-text-black"
+            class="signature-slide signature-slide--split signature-slide--image-left"
             aria-labelledby="signature-trizone-title"
           >
             <div class="signature-slide-copy">
               <h3 id="signature-trizone-title">
-                TriZone <br />
-                Calf Kneading
+                Triple-Roller <br />
+                Calf Scrapers
               </h3>
               <p>
-                Dual foot rollers and advanced rear and side calf scrapers
-                deliver a deeply soothing massage. This distinctive
-                configuration provides comprehensive relief and exceptional
-                lower-leg comfort.
+                A signature feature of the flagship Osaki Pinnacle DuoFlex, this
+                system uses three rollers per calf, with one at the back and one
+                on each side.
+              </p>
+              <p>
+                The rear roller massages the back of the calf, while the side
+                rollers reach the inner and outer calf. This broader coverage
+                creates a more enveloping massage for tired legs.
               </p>
             </div>
             <img
-              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/5.pinnacleLE_trizone.webp?v=1797611192"
-              alt="Calves and feet in the chair’s TriZone massage cradle"
+              src="https://cdn.shopify.com/s/files/1/0826/5472/4418/files/5.pinnacleLE_trizone.webp?v=1798042984"
+              alt="Cutaway showing the rear and side rollers around each calf"
             />
           </article>
         </div>
