@@ -21,423 +21,2033 @@
 -->
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Osaki Eden Duo 4D + 2D Massage Chair</title>
-</head>
-<body>
-<article id="eden-duo-product" aria-labelledby="eden-duo-title">
-  <style>
-#eden-duo-product {
-  --eden-ink: #152539;
-  --eden-body: #435369;
-  --eden-mist: #edf2f7;
-  --eden-border: #dce4ee;
-  width: 100%;
-  max-width: 1040px;
-  margin: 0 auto;
-  color: var(--eden-ink);
-  font-family: var(--font-body-family, system-ui, sans-serif);
-  font-size: 16px;
-  line-height: 1.55;
-}
-#eden-duo-product *, #eden-duo-product *::before, #eden-duo-product *::after {
-  box-sizing: border-box;
-}
-#eden-duo-product h2, #eden-duo-product h3, #eden-duo-product p, #eden-duo-product figure {
-  margin: 0;
-}
-#eden-duo-product h2, #eden-duo-product h3 {
-  color: inherit;
-  font-weight: 700;
-  letter-spacing: -0.5px;
-  line-height: 1.13;
-}
-#eden-duo-product h2 { font-size: clamp(26px, 4vw, 38px); }
-#eden-duo-product h3 { font-size: clamp(23px, 3.2vw, 34px); }
-#eden-duo-product p { color: var(--eden-body); }
-#eden-duo-product img { display: block; width: 100%; height: auto; }
-#eden-duo-product .eden-duo-sr {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
-#eden-duo-product .eden-duo-intro {
-  max-width: 660px;
-  margin: clamp(26px, 5vw, 58px) auto 0;
-  padding: 0 16px;
-  text-align: center;
-}
-#eden-duo-product .eden-duo-colors {
-  min-width: 0;
-  max-width: 780px;
-  margin: 32px auto clamp(32px, 7vw, 80px);
-  padding: 0 12px;
-  border: 0;
-  text-align: center;
-}
-#eden-duo-product .eden-duo-colors legend {
-  margin: 0 auto 16px;
-  color: var(--eden-ink);
-  font-weight: 700;
-}
-#eden-duo-product .eden-duo-color-controls {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 6px 14px;
-  margin-top: 14px;
-}
-#eden-duo-product .eden-duo-color-controls label {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  min-height: 44px;
-  padding: 5px 8px;
-  border-radius: 6px;
-  cursor: pointer;
-}
-#eden-duo-product .eden-duo-color-controls input {
-  margin: 0;
-  accent-color: #315979;
-}
-#eden-duo-product .eden-duo-color-controls label:has(:checked) {
-  background: var(--eden-mist);
-  font-weight: 700;
-}
-#eden-duo-product .eden-duo-color-images {
-  display: grid;
-  place-items: center;
-  min-height: clamp(160px, 44vw, 370px);
-}
-#eden-duo-product .eden-duo-color-images img {
-  display: none;
-  max-height: clamp(160px, 44vw, 370px);
-  object-fit: contain;
-}
-#eden-duo-product .eden-duo-colors:has([value="all"]:checked) [data-color="all"],
-#eden-duo-product .eden-duo-colors:has([value="slate-gray"]:checked) [data-color="slate-gray"],
-#eden-duo-product .eden-duo-colors:has([value="black"]:checked) [data-color="black"],
-#eden-duo-product .eden-duo-colors:has([value="walnut"]:checked) [data-color="walnut"] { display: block; }
-#eden-duo-product .eden-duo-sections {
-  display: grid;
-  gap: clamp(22px, 4vw, 42px);
-}
-#eden-duo-product .eden-duo-feature {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-  align-items: center;
-  background: var(--eden-mist);
-  border-radius: 12px;
-  overflow: hidden;
-}
-#eden-duo-product .eden-duo-feature-reverse {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
-}
-#eden-duo-product .eden-duo-feature-reverse .eden-duo-feature-media { order: 2; }
-#eden-duo-product .eden-duo-feature-copy {
-  padding: clamp(22px, 5vw, 56px);
-}
-#eden-duo-product .eden-duo-feature-copy p { margin-top: 14px; }
-#eden-duo-product .eden-duo-feature-media { min-width: 0; }
-#eden-duo-product .eden-duo-pair {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: center;
-  gap: 8px;
-}
-#eden-duo-product .eden-duo-video {
-  display: block;
-  width: 100%;
-  aspect-ratio: 1;
-  background: #152539;
-}
-#eden-duo-product .eden-duo-programs {
-  display: grid;
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-  align-items: center;
-  overflow: hidden;
-  border-radius: 12px;
-  background: var(--eden-mist);
-}
-#eden-duo-product .eden-duo-program-copy { padding: clamp(22px, 4vw, 44px); }
-#eden-duo-product .eden-duo-program-copy h3 { margin-top: 26px; font-size: 23px; }
-#eden-duo-product .eden-duo-program-copy p { margin-top: 10px; }
-#eden-duo-product .eden-duo-program-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(105px, 1fr));
-  gap: 6px;
-  margin: 14px 0 0;
-  padding: 0;
-  list-style: none;
-}
-#eden-duo-product .eden-duo-program-list li {
-  padding: 6px 8px;
-  border-radius: 5px;
-  background: #fff;
-  color: var(--eden-ink);
-  font-size: 13px;
-}
-#eden-duo-product .eden-duo-specs { padding: clamp(14px, 3vw, 32px); }
-#eden-duo-product .eden-duo-specs h2 { margin-bottom: 24px; }
-#eden-duo-product .eden-duo-spec-figures {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: center;
-  gap: 16px;
-  margin-bottom: 24px;
-}
-#eden-duo-product .eden-duo-spec-figures img {
-  max-height: 315px;
-  object-fit: contain;
-}
-#eden-duo-product .eden-duo-spec-grid { margin: 0 0 28px; }
-#eden-duo-product .eden-duo-spec-line {
-  display: grid;
-  grid-template-columns: minmax(114px, 0.8fr) minmax(0, 1.2fr);
-  gap: 14px;
-  padding: 12px 0;
-  border-bottom: 1px solid var(--eden-border);
-}
-#eden-duo-product .eden-duo-spec-line dt { font-weight: 700; }
-#eden-duo-product .eden-duo-spec-line dd { margin: 0; color: var(--eden-body); }
-#eden-duo-product .eden-duo-specs a { color: #23537e; text-decoration: underline; }
-@media (max-width: 640px) {
-  #eden-duo-product .eden-duo-feature,
-  #eden-duo-product .eden-duo-feature-reverse,
-  #eden-duo-product .eden-duo-programs { grid-template-columns: minmax(0, 1fr); }
-  #eden-duo-product .eden-duo-feature-reverse .eden-duo-feature-media { order: 0; }
-  #eden-duo-product .eden-duo-color-controls {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    max-width: 270px;
-    margin-right: auto;
-    margin-left: auto;
-  }
-}
-  </style>
-  <header>
-    <h2 id="eden-duo-title" class="eden-duo-sr">Osaki Eden Duo 4D + 2D Massage Chair</h2>
-    <img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-hero.webp?v=1798562027" alt="Osaki Eden Duo 4D + 2D in Slate Gray" width="1800" height="1068" fetchpriority="high">
-    <p class="eden-duo-intro">The Eden Duo pairs a 4D upper-body mechanism with a 2D lower-body mechanism for simultaneous massage. It combines an SL-track, 32 air cells, calf kneading, and three stages of zero gravity with touchscreen, Bluetooth, and voice controls.</p>
-  </header>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Osaki Eden Duo 4D + 2D Massage Chair</title>
+    <link
+      href="https://ota-shawn.github.io/Products/globalProductDescription.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <article id="eden-duo-product" aria-labelledby="eden-duo-title">
+      <style>
+        #eden-duo-product {
+          --eden-ink: #353739;
+          --eden-silver: #d1d5df;
+          --eden-inset: clamp(12px, 4.6%, 48px);
+          --eden-pad: clamp(20px, 4.7vw, 48px);
+          --eden-gap: clamp(8px, 1.4vw, 15px);
+          --eden-copy: clamp(15px, 1.8vw, 19px);
+          --eden-title: clamp(24px, 4.05vw, 44px);
+          box-sizing: border-box;
+          width: 100%;
+          max-width: 1024px;
+          margin-inline: auto;
+          background: #fff;
+          color: var(--eden-ink);
+          font:
+            400 var(--eden-copy) / 1.48 Poppins,
+            Arial,
+            Helvetica,
+            sans-serif;
+          letter-spacing: normal;
+          text-align: left;
+        }
+        #eden-duo-product :where(*) {
+          box-sizing: inherit;
+        }
+        #eden-duo-product :where(h2, h3, p, figure, ul, ol) {
+          margin: 0;
+        }
+        #eden-duo-product :where(img, video) {
+          display: block;
+          max-width: 100%;
+        }
+        #eden-duo-product img {
+          height: auto;
+        }
+        #eden-duo-product .eden-sr {
+          position: absolute;
+          width: 1px;
+          height: 1px;
+          overflow: hidden;
+          clip-path: inset(50%);
+          white-space: nowrap;
+        }
+        #eden-duo-product .eden-title,
+        #eden-duo-product .eden-subtitle {
+          color: inherit;
+          font-weight: 700;
+          line-height: 1.12;
+          letter-spacing: -0.5px;
+          text-transform: uppercase;
+        }
+        #eden-duo-product .eden-title {
+          font-size: var(--eden-title);
+        }
+        #eden-duo-product .eden-subtitle {
+          font-size: clamp(17px, 2.55vw, 24px);
+        }
+        #eden-duo-product .eden-copy {
+          margin-top: 10px;
+          color: #666;
+        }
+        #eden-duo-product .eden-center {
+          text-align: center;
+        }
+        #eden-duo-product .eden-intro {
+          width: min(100%, 820px);
+          margin-inline: auto;
+          padding: 18px var(--eden-pad) 0;
+          text-align: center;
+        }
+        #eden-duo-product .eden-intro p + p {
+          margin-top: 16px;
+        }
+        #eden-duo-product .eden-hero,
+        #eden-duo-product .eden-wide-image {
+          width: 100%;
+        }
 
-  <fieldset class="eden-duo-colors">
-    <legend>Explore the colors</legend>
-    <div class="eden-duo-color-images">
-        <img data-color="all" src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-all-colors.webp?v=1798562027" alt="Eden Duo in Slate Gray, Black, and Walnut" width="1500" height="622" decoding="async">
-        <img data-color="slate-gray" src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-slate-gray.webp?v=1798562027" alt="Eden Duo in Slate Gray" width="1137" height="1110" decoding="async">
-        <img data-color="black" src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-black.webp?v=1798562027" alt="Eden Duo in Black" width="1137" height="1110" decoding="async">
-        <img data-color="walnut" src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-walnut.webp?v=1798562027" alt="Eden Duo in Walnut" width="1137" height="1110" decoding="async">
-    </div>
-    <div class="eden-duo-color-controls">
-        <label><input type="radio" name="eden-duo-color" value="all"> All colors</label>
-        <label><input type="radio" name="eden-duo-color" value="slate-gray" checked> Slate Gray</label>
-        <label><input type="radio" name="eden-duo-color" value="black"> Black</label>
-        <label><input type="radio" name="eden-duo-color" value="walnut"> Walnut</label>
-    </div>
-  </fieldset>
+        #eden-duo-product .eden-carousel {
+          position: relative;
+          min-width: 0;
+          padding: 0;
+          margin: clamp(34px, 7vw, 80px) var(--eden-inset)
+            clamp(52px, 12vw, 132px);
+          border: 0;
+        }
+        #eden-duo-product .eden-carousel input {
+          position: absolute;
+          width: 1px;
+          height: 1px;
+          opacity: 0;
+        }
+        #eden-duo-product .eden-color-stage {
+          position: relative;
+          display: grid;
+          min-height: clamp(200px, 44vw, 450px);
+          place-items: center;
+          padding-inline: 46px;
+        }
+        #eden-duo-product .eden-color-img {
+          display: none;
+          max-height: clamp(200px, 44vw, 450px);
+          object-fit: contain;
+        }
+        #eden-duo-product .eden-color-img[data-eden-color="all"] {
+          width: 100%;
+          max-width: 850px;
+        }
+        #eden-duo-product
+          .eden-carousel:has([value="all"]:checked)
+          [data-eden-color="all"],
+        #eden-duo-product
+          .eden-carousel:has([value="black"]:checked)
+          [data-eden-color="black"],
+        #eden-duo-product
+          .eden-carousel:has([value="walnut"]:checked)
+          [data-eden-color="walnut"],
+        #eden-duo-product
+          .eden-carousel:has([value="slate-gray"]:checked)
+          [data-eden-color="slate-gray"] {
+          display: block;
+        }
+        #eden-duo-product .eden-arrow {
+          position: absolute;
+          top: calc(50% - 22px);
+          display: grid;
+          place-items: center;
+          width: 44px;
+          height: 44px;
+          padding: 0;
+          border: 0;
+          background: transparent;
+          color: var(--eden-ink);
+          cursor: pointer;
+        }
+        #eden-duo-product .eden-arrow::after {
+          width: 12px;
+          height: 12px;
+          border-top: 2px solid currentColor;
+          border-right: 2px solid currentColor;
+          content: "";
+          transform: rotate(45deg);
+        }
+        #eden-duo-product .eden-prev {
+          inset-inline-start: 0;
+        }
+        #eden-duo-product .eden-prev::after {
+          transform: rotate(-135deg);
+        }
+        #eden-duo-product .eden-next {
+          inset-inline-end: 0;
+        }
+        #eden-duo-product .eden-swatches {
+          display: flex;
+          justify-content: center;
+          width: fit-content;
+          padding: 3px 8px;
+          margin: 20px auto 0;
+          border-radius: 100px;
+          background: #ecebea;
+        }
+        #eden-duo-product .eden-swatch {
+          display: grid;
+          width: 44px;
+          height: 44px;
+          place-items: center;
+          border-radius: 50%;
+          cursor: pointer;
+        }
+        #eden-duo-product .eden-swatch::after {
+          width: 26px;
+          height: 26px;
+          border: 1px solid #595959;
+          border-radius: 50%;
+          background: var(--eden-swatch);
+          content: "";
+        }
+        #eden-duo-product .eden-swatch-all {
+          --eden-swatch:
+            radial-gradient(
+              circle at 40% 35%,
+              oklab(1 0 0 / 1) 0 4%,
+              oklab(1 0 0 / 0) 50%
+            ),
+            conic-gradient(
+              from 0deg,
+              oklab(76.8% 0.001 0.01) 0deg,
+              oklab(41.598% 0.01388 0.04585) 90deg,
+              oklab(19.241% 0.00154 0.00046) 180deg,
+              oklab(45.45% 0.0193 0.08842) 270deg,
+              oklab(76.8% 0.001 0.01) 360deg
+            );
+        }
+        #eden-duo-product .eden-swatch-black {
+          --eden-swatch: #222221;
+        }
+        #eden-duo-product .eden-swatch-walnut {
+          --eden-swatch: #9a7256;
+        }
+        #eden-duo-product .eden-swatch-gray {
+          --eden-swatch: #b6b7b5;
+        }
+        #eden-duo-product .eden-swatch:has(:checked)::after {
+          outline: 2px solid #181818;
+          outline-offset: 3px;
+        }
+        #eden-duo-product .eden-swatch:has(:focus-visible) {
+          outline: 2px solid #246386;
+        }
+        #eden-duo-product .eden-arrow:focus-visible {
+          outline: 2px solid #246386;
+          outline-offset: 2px;
+        }
 
-  <div class="eden-duo-sections">
+        #eden-duo-product .eden-content {
+          padding-inline: var(--eden-inset);
+        }
+        #eden-duo-product .eden-panels {
+          display: grid;
+          gap: var(--eden-gap);
+        }
+        #eden-duo-product .eden-panel {
+          position: relative;
+          overflow: hidden;
+          background: var(--eden-silver);
+        }
+        #eden-duo-product .eden-panel-bg {
+          background-image: var(--eden-backdrop);
+          background-position: center;
+          background-size: cover;
+        }
+        #eden-duo-product .eden-panel-index {
+          position: relative;
+          z-index: 1;
+          display: flex;
+          justify-content: space-between;
+          padding: 12px 2.5%;
+          border-bottom: 1px solid #5b606938;
+          background: #c7cbd438;
+          color: #3b3d41;
+          font-size: clamp(12px, 1.5vw, 16px);
+          line-height: 1.3;
+          text-transform: uppercase;
+        }
+        #eden-duo-product .eden-panel-content {
+          padding: var(--eden-pad);
+        }
+        #eden-duo-product .eden-icon {
+          width: clamp(32px, 5vw, 60px);
+          margin-bottom: 10px;
+        }
+        #eden-duo-product .eden-center .eden-icon {
+          margin-inline: auto;
+        }
+        #eden-duo-product .eden-panel-heading {
+          max-width: 670px;
+          margin-inline: auto;
+        }
+        #eden-duo-product .eden-panel-heading .eden-copy {
+          max-width: 560px;
+          margin-inline: auto;
+        }
+        #eden-duo-product .eden-mech {
+          background: linear-gradient(#e8e9f1 0%, #d7dae4 62%, #c9cdd8 100%);
+        }
+        #eden-duo-product .eden-mech-body {
+          position: relative;
+          display: flex;
+          align-items: flex-start;
+          aspect-ratio: 1.05;
+        }
+        #eden-duo-product .eden-mech-copy {
+          position: relative;
+          z-index: 1;
+          width: 61%;
+          padding: var(--eden-pad) 0 0 var(--eden-pad);
+        }
+        #eden-duo-product .eden-mech-copy .eden-title {
+          font-size: clamp(25px, 3.7vw, 41px);
+        }
+        #eden-duo-product .eden-mech-body > img {
+          position: absolute;
+          right: 0;
+          bottom: 0;
+          width: 100%;
+          clip-path: polygon(61% 0, 100% 0, 100% 100%, 0 100%, 0 24%, 61% 24%);
+        }
+        #eden-duo-product .eden-pair,
+        #eden-duo-product .eden-split,
+        #eden-duo-product .eden-tiles {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: var(--eden-gap);
+        }
+        #eden-duo-product .eden-pair {
+          gap: clamp(12px, 4vw, 52px);
+        }
+        #eden-duo-product .eden-sealed-image {
+          width: 100%;
+          border-radius: clamp(12px, 3vw, 32px);
+          box-shadow: 2px 8px 12px #22293633;
+        }
+        #eden-duo-product .eden-health-details {
+          display: grid;
+          grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+          align-items: center;
+          gap: clamp(12px, 4vw, 44px);
+          margin-top: clamp(26px, 6vw, 60px);
+        }
+        #eden-duo-product .eden-health-label {
+          width: min(32%, 128px);
+          margin-bottom: 12px;
+        }
+        #eden-duo-product .eden-metrics {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          justify-items: center;
+          gap: 16px 12px;
+          padding: 0;
+          list-style: none;
+          text-align: center;
+        }
+        #eden-duo-product .eden-metrics li {
+          margin: 0;
+          font-weight: 700;
+          font-size: clamp(12px, 1.65vw, 17px);
+          line-height: 1.12;
+          text-transform: uppercase;
+        }
+        #eden-duo-product .eden-metrics img {
+          width: clamp(44px, 8vw, 104px);
+          margin: 0 auto 8px;
+        }
+        #eden-duo-product .eden-phone-pair {
+          margin: clamp(22px, 5vw, 50px) auto 0;
+          max-width: 840px;
+        }
+        #eden-duo-product .eden-phone-card {
+          width: min(100%, 650px);
+          margin: clamp(18px, 4vw, 42px) auto 0;
+          padding: clamp(15px, 3vw, 27px);
+          border-radius: 10px;
+          background: linear-gradient(140deg, #fff, #e3e4e9);
+          box-shadow: 2px 7px 12px #24293250;
+        }
+        #eden-duo-product .eden-phone-steps {
+          display: grid;
+          gap: 5px;
+          width: fit-content;
+          padding: 0;
+          margin: 10px auto 0;
+          list-style: none;
+          text-align: left;
+        }
+        #eden-duo-product .eden-phone-steps li {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          margin: 0;
+        }
+        #eden-duo-product .eden-phone-card img {
+          width: 21px;
+          height: auto;
+          flex: 0 0 21px;
+        }
+        #eden-duo-product .eden-phone-path {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 8px;
+          padding: 0;
+          margin: 14px 0;
+          list-style: none;
+        }
+        #eden-duo-product .eden-phone-path li {
+          display: inline-flex;
+          align-items: center;
+          gap: 6px;
+          margin: 0;
+        }
+        #eden-duo-product .eden-phone-path li:not(:last-child)::after {
+          margin-left: 2px;
+          content: "›";
+        }
+        #eden-duo-product .eden-phone-modes {
+          display: grid;
+          gap: 6px;
+          justify-content: center;
+          font-size: 15px;
+        }
+        #eden-duo-product .eden-phone-mode {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          justify-content: flex-start;
+          column-gap: 12px;
+          row-gap: 3px;
+        }
+        #eden-duo-product .eden-phone-mode strong {
+          display: inline-flex;
+          align-items: center;
+          gap: 5px;
+          color: #397990;
+          text-transform: uppercase;
+        }
+        #eden-duo-product .eden-bullets {
+          margin: 10px 0 0;
+          padding-inline-start: 19px;
+          list-style: disc outside;
+          text-align: left;
+          color: #666;
+        }
+        #eden-duo-product .eden-bullets li {
+          display: list-item;
+          margin: 4px 0;
+        }
 
-    <section class="eden-duo-feature" aria-labelledby="eden-duo-mechanism">
-      <div class="eden-duo-feature-media">
-        <img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-dual-mechanism.webp?v=1798562027" alt="Dual 4D and 2D roller mechanisms" width="1500" height="990" loading="lazy" decoding="async">
-      </div>
-      <div class="eden-duo-feature-copy">
-        <h3 id="eden-duo-mechanism">Dual Mech 4D + 2D Massage Technology</h3>
-        <p>The dual 4D + 2D system uses two independent massage mechanisms to work on different areas of the body at the same time. The chair’s SL-track follows the back and extends into the seat.</p>
-      </div>
-    </section>
-    <section class="eden-duo-feature eden-duo-feature-reverse" aria-labelledby="eden-duo-health">
-      <div class="eden-duo-feature-media">
-        <div class="eden-duo-pair"><img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-hand-sensor.webp?v=1798562027" alt="Integrated hand sensor" width="1293" height="1293" loading="lazy" decoding="async"><img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-health-display.webp?v=1798562027" alt="Tablet showing wellness readings" width="1293" height="1293" loading="lazy" decoding="async"></div>
-      </div>
-      <div class="eden-duo-feature-copy">
-        <h3 id="eden-duo-health">Intelligent Health Detection</h3>
-        <p>Rest your hand on the integrated sensor and view the chair’s wellness readings on the tablet before selecting a massage.</p>
-      </div>
-    </section>
-    <section class="eden-duo-feature" aria-labelledby="eden-duo-phone">
-      <div class="eden-duo-feature-media">
-        <div class="eden-duo-pair"><img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-phone-mount.webp?v=1798562027" alt="Phone mounted above the tablet" width="1260" height="1260" loading="lazy" decoding="async"><img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-phone-control.webp?v=1798562027" alt="Phone control on the armrest" width="1260" height="1260" loading="lazy" decoding="async"></div>
-      </div>
-      <div class="eden-duo-feature-copy">
-        <h3 id="eden-duo-phone">Phone Controller via Bluetooth</h3>
-        <p>Pair your phone over Bluetooth and use the armrest controller to navigate it while seated. On compatible iPhones, turn on AssistiveTouch under Settings → Accessibility → Touch.</p>
-      </div>
-    </section>
-    <section class="eden-duo-feature eden-duo-feature-reverse" aria-labelledby="eden-duo-sonic">
-      <div class="eden-duo-feature-media">
-        <video class="eden-duo-video" controls playsinline preload="metadata" aria-label="Acoustic wave massage demonstration">
-  <source src="https://cdn.shopify.com/videos/c/vp/e1fca551e6ec4d538342b2221f4969a3/e1fca551e6ec4d538342b2221f4969a3.HD-720p-1.6Mbps-107128934.mp4" type="video/mp4">
-  <a href="https://cdn.shopify.com/videos/c/vp/e1fca551e6ec4d538342b2221f4969a3/e1fca551e6ec4d538342b2221f4969a3.HD-720p-1.6Mbps-107128934.mp4">Watch acoustic wave massage demonstration</a>
-</video>
-      </div>
-      <div class="eden-duo-feature-copy">
-        <h3 id="eden-duo-sonic">4D+ Acoustic Wave Bluetooth Speakers</h3>
-        <p>Play audio through the built-in Bluetooth speakers. Acoustic wave massage adds rhythmic vibration to the roller massage.</p>
-      </div>
-    </section>
-    <section class="eden-duo-feature" aria-labelledby="eden-duo-voice">
-      <div class="eden-duo-feature-media">
-        <img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-voice-control.webp?v=1798562028" alt="A seated user activating voice control" width="1500" height="903" loading="lazy" decoding="async">
-      </div>
-      <div class="eden-duo-feature-copy">
-        <h3 id="eden-duo-voice">Intelligent Voice Control</h3>
-        <p>Enjoy effortless control with Intelligent Voice Control. Simply speak your commands to adjust massage settings, select programs, and personalize your relaxation experience—all without lifting a finger.</p>
-      </div>
-    </section>
-    <section class="eden-duo-feature eden-duo-feature-reverse" aria-labelledby="eden-duo-calf">
-      <div class="eden-duo-feature-media">
-        <video class="eden-duo-video" controls playsinline preload="metadata" aria-label="Calf kneading demonstration">
-  <source src="https://cdn.shopify.com/videos/c/vp/d1920eb9080a458f937fe719d1901e08/d1920eb9080a458f937fe719d1901e08.HD-1080p-2.5Mbps-107128933.mp4" type="video/mp4">
-  <a href="https://cdn.shopify.com/videos/c/vp/d1920eb9080a458f937fe719d1901e08/d1920eb9080a458f937fe719d1901e08.HD-1080p-2.5Mbps-107128933.mp4">Watch calf kneading demonstration</a>
-</video>
-      </div>
-      <div class="eden-duo-feature-copy">
-        <h3 id="eden-duo-calf">Deep Calf Kneading Massage</h3>
-        <p>The calf kneading mechanism applies a deep, rolling motion around the lower legs. The footrest positions the legs for calf and foot massage.</p>
-      </div>
-    </section>
-    <section class="eden-duo-feature" aria-labelledby="eden-duo-air">
-      <div class="eden-duo-feature-media">
-        <img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-air-compression.webp?v=1798562028" alt="Air massage zones at the shoulders, arms, calves, and feet" width="1491" height="1500" loading="lazy" decoding="async">
-      </div>
-      <div class="eden-duo-feature-copy">
-        <h3 id="eden-duo-air">32-Cell Air Compression Massage</h3>
-        <p>The chair’s 32 air cells apply rhythmic compression at the shoulders, arms, calves, and feet. Choose from five air pressure levels.</p>
-      </div>
-    </section>
-    <section class="eden-duo-feature eden-duo-feature-reverse" aria-labelledby="eden-duo-heating">
-      <div class="eden-duo-feature-media">
-        <img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-heating.webp?v=1798562028" alt="Calf and lumbar heating zones" width="1500" height="1500" loading="lazy" decoding="async">
-      </div>
-      <div class="eden-duo-feature-copy">
-        <h3 id="eden-duo-heating">Calf &amp; Lumbar Heating Therapy</h3>
-        <p>Turn on targeted warmth at the calves and lumbar area during a massage.</p>
-      </div>
-    </section>
-    <section class="eden-duo-feature" aria-labelledby="eden-duo-space">
-      <div class="eden-duo-feature-media">
-        <img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-space-saving.webp?v=1798562028" alt="Seven inches of wall clearance for reclining" width="1484" height="1500" loading="lazy" decoding="async">
-      </div>
-      <div class="eden-duo-feature-copy">
-        <h3 id="eden-duo-space">Space-Saving Technology</h3>
-        <p>The chair slides forward as it reclines and requires 7 inches of clearance between the chair and the wall.</p>
-      </div>
-    </section>
-    <section class="eden-duo-feature eden-duo-feature-reverse" aria-labelledby="eden-duo-scan">
-      <div class="eden-duo-feature-media">
-        <img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-body-scan.webp?v=1798562028" alt="Body scan along the back" width="1484" height="1500" loading="lazy" decoding="async">
-      </div>
-      <div class="eden-duo-feature-copy">
-        <h3 id="eden-duo-scan">Body Scan Technology</h3>
-        <p>The automatic body scan detects your shoulder position so the chair can tailor the roller movement to your height.</p>
-      </div>
-    </section>
-    <section class="eden-duo-feature" aria-labelledby="eden-duo-zero">
-      <div class="eden-duo-feature-media">
-        <img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-zero-gravity.webp?v=1798562028" alt="Eden Duo in the zero gravity position" width="1500" height="725" loading="lazy" decoding="async">
-      </div>
-      <div class="eden-duo-feature-copy">
-        <h3 id="eden-duo-zero">3-Stage Zero Gravity</h3>
-        <p>Choose from three reclining positions that raise your legs and distribute your weight across the chair.</p>
-      </div>
-    </section>
-    <section class="eden-duo-programs" aria-labelledby="eden-duo-automatic">
-      <img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-programs.webp?v=1798562028" alt="A seated user running a massage program" width="880" height="1500" loading="lazy" decoding="async">
-      <div class="eden-duo-program-copy">
-        <h2 id="eden-duo-automatic">20 Auto Programs</h2>
-        <p>Choose from 20 presets for relaxation, stretching, and targeted massage.</p>
-        <h3>12 Manual Modes</h3>
-        <p>Custom manual techniques that target where you need relief most.</p>
-        <ul class="eden-duo-program-list">
-            <li>Kneading</li>
-            <li>Tapping</li>
-            <li>Clapping</li>
-            <li>Swedish</li>
-            <li>Rolling</li>
-            <li>Shiatsu</li>
-            <li>Scraping</li>
-            <li>Pressing</li>
-            <li>Pointing</li>
-            <li>Soothing</li>
-            <li>Dialing</li>
-            <li>Knocking</li>
-        </ul>
-      </div>
-    </section>
-    <section class="eden-duo-feature eden-duo-feature-reverse" aria-labelledby="eden-duo-footrest">
-      <div class="eden-duo-feature-media">
-        <img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-footrest.webp?v=1798562028" alt="Automatic footrest with 6.5 inches of extension" width="1481" height="1500" loading="lazy" decoding="async">
-      </div>
-      <div class="eden-duo-feature-copy">
-        <h3 id="eden-duo-footrest">Automatic Extendable Footrest</h3>
-        <p>The Automatic Extendable Footrest seamlessly adjusts to your leg length for a customized fit. Designed to accommodate a wide range of heights and body types, it ensures exceptional comfort and personalized support for a truly luxurious massage experience.</p>
-      </div>
-    </section>
-    <section class="eden-duo-feature" aria-labelledby="eden-duo-rollers">
-      <div class="eden-duo-feature-media">
-        <img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-foot-rollers.webp?v=1798562028" alt="Three massage rollers beneath the foot" width="1484" height="1500" loading="lazy" decoding="async">
-      </div>
-      <div class="eden-duo-feature-copy">
-        <h3 id="eden-duo-rollers">3 Specialized Foot Rollers Massage</h3>
-        <p>Equipped with 3 Specialized Foot Rollers, the Eden Duo provides targeted massage therapy to the soles of your feet. The multi-point rolling action helps soothe aching feet in 3 adjustable intensity levels, as well as an off mode that cycles through the levels.</p>
-      </div>
-    </section>
-    <section class="eden-duo-feature eden-duo-feature-reverse" aria-labelledby="eden-duo-remote">
-      <div class="eden-duo-feature-media">
-        <img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-touchscreen.webp?v=1798562028" alt="A user adjusting the touchscreen remote" width="1479" height="1479" loading="lazy" decoding="async">
-      </div>
-      <div class="eden-duo-feature-copy">
-        <h3 id="eden-duo-remote">Touchscreen Remote</h3>
-        <p>Take complete control of your massage experience with an intuitive touchscreen remote. Easily adjust massage settings, explore personalized programs, and fine-tune your comfort with just a tap.</p>
-      </div>
-    </section>
-    <section class="eden-duo-feature" aria-labelledby="eden-duo-extras">
-      <div class="eden-duo-feature-media">
-        <img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-extra-features.webp?v=1798562029" alt="Charging points, tablet, and shortcut panel" width="1459" height="1500" loading="lazy" decoding="async">
-      </div>
-      <div class="eden-duo-feature-copy">
-        <h3 id="eden-duo-extras">Extra Features</h3>
-        <p>Save preferred settings with the memory function, adjust common settings from the shortcut panel, and charge a device using the wireless tray or USB charging port.</p>
-      </div>
-    </section>
-    <section class="eden-duo-specs" aria-labelledby="eden-duo-specification">
-      <h2 id="eden-duo-specification">Dimensions &amp; Specifications</h2>
-      <div class="eden-duo-spec-figures">
-        <img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-front-dimensions.webp?v=1798562029" alt="Front view with chair, shoulder, and seat widths" width="813" height="1500" loading="lazy" decoding="async">
-        <img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-side-dimensions.webp?v=1798562029" alt="Side view with upright and reclined dimensions" width="1500" height="1113" loading="lazy" decoding="async">
-      </div>
-      <dl class="eden-duo-spec-grid">
-        <div class="eden-duo-spec-line"><dt>Model</dt><dd>Osaki Eden Duo</dd></div>
-        <div class="eden-duo-spec-line"><dt>Mechanism and track</dt><dd>Dual 4D + 2D · SL-Track</dd></div>
-        <div class="eden-duo-spec-line"><dt>Colors</dt><dd>Black, Walnut, Slate Gray</dd></div>
-        <div class="eden-duo-spec-line"><dt>Upright (W × L × H)</dt><dd>30″ × 62″ × 45″</dd></div>
-        <div class="eden-duo-spec-line"><dt>Reclined (W × L × H)</dt><dd>30″ × 77″ × 33″</dd></div>
-        <div class="eden-duo-spec-line"><dt>Shoulder and seat width</dt><dd>21.5″ at the shoulders · 19.5″ at the seat</dd></div>
-        <div class="eden-duo-spec-line"><dt>Chair weight</dt><dd>255.6 lb</dd></div>
-        <div class="eden-duo-spec-line"><dt>Maximum user weight</dt><dd>270 lb</dd></div>
-        <div class="eden-duo-spec-line"><dt>Minimum doorway</dt><dd>30″ assembled</dd></div>
-        <div class="eden-duo-spec-line"><dt>Box 1 (W × L × H)</dt><dd>30″ × 63″ × 34″ · 240.3 lb</dd></div>
-        <div class="eden-duo-spec-line"><dt>Box 2 (W × L × H)</dt><dd>22.8″ × 25.0″ × 27.0″ · 64.0 lb</dd></div>
-      </dl>
-      <h3>Minimum Doorway &amp; Packaging</h3>
-      <div class="eden-duo-spec-figures">
-        <img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-doorway.webp?v=1798562030" alt="Assembled chair with a 30-inch minimum doorway" width="812" height="1500" loading="lazy" decoding="async">
-        <div class="eden-duo-pair">
-          <img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-packaging-1.webp?v=1798562029" alt="Chair carton, 30 by 63 by 34 inches" width="1197" height="984" loading="lazy" decoding="async">
-          <img src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-packaging-2.webp?v=1798562029" alt="Footrest carton, 22.8 by 25 by 27 inches" width="984" height="984" loading="lazy" decoding="async">
+        #eden-duo-product .eden-sonic {
+          background: linear-gradient(
+            #c8cbd2,
+            #e5e7ee 43%,
+            #c4c9d4 72%,
+            #ccd0d9
+          );
+        }
+        #eden-duo-product .eden-sonic-intro,
+        #eden-duo-product .eden-science {
+          align-items: center;
+          margin-top: clamp(22px, 5vw, 48px);
+        }
+        #eden-duo-product .eden-video {
+          width: 100%;
+          aspect-ratio: 1;
+          border-radius: clamp(12px, 2.2vw, 24px);
+          object-fit: cover;
+          background: #222730;
+        }
+        #eden-duo-product .eden-sonic .eden-wide-image {
+          width: calc(100% + var(--eden-pad) + var(--eden-pad));
+          max-width: none;
+          margin-inline: calc(-1 * var(--eden-pad));
+          margin-top: 12px;
+        }
+        #eden-duo-product .eden-sonic-icons {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          margin-top: 14px;
+        }
+        #eden-duo-product .eden-sonic-icons img {
+          width: clamp(36px, 6vw, 68px);
+        }
+        #eden-duo-product .eden-compare {
+          display: grid;
+          grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+          /* align-items: center; */
+          gap: clamp(6px, 2vw, 18px);
+          margin-top: var(--eden-pad);
+        }
+        #eden-duo-product .eden-compare figure img {
+          width: 100%;
+          margin-top: 8px;
+          border-radius: 12px;
+        }
+        #eden-duo-product .eden-compare-mark {
+          width: clamp(28px, 5vw, 52px);
+          padding-top: 30px;
+        }
+        #eden-duo-product .eden-sonic-line {
+          margin-top: 24px;
+          font-weight: 600;
+        }
+        #eden-duo-product .eden-voice .eden-panel-content {
+          padding-bottom: 0;
+        }
+        #eden-duo-product .eden-calf .eden-video {
+          width: 54%;
+          margin: clamp(20px, 4vw, 42px) auto 0;
+        }
+
+        #eden-duo-product .eden-details {
+          display: grid;
+          gap: clamp(20px, 5vw, 50px);
+          margin-top: clamp(42px, 8vw, 92px);
+        }
+        #eden-duo-product .eden-white-split {
+          align-items: center;
+          gap: clamp(18px, 5vw, 52px);
+        }
+        #eden-duo-product .eden-heat-note {
+          margin-top: clamp(17px, 3.2vw, 34px);
+          font-size: clamp(14px, 1.65vw, 17px);
+        }
+        #eden-duo-product .eden-air .eden-copy-block {
+          grid-column: 1;
+          grid-row: 1;
+        }
+        #eden-duo-product .eden-air .eden-wide-image {
+          grid-column: 2;
+          grid-row: 1;
+        }
+        #eden-duo-product .eden-tiles {
+          align-items: stretch;
+        }
+        #eden-duo-product .eden-tile {
+          background: var(--eden-silver);
+        }
+        #eden-duo-product .eden-tile > img {
+          width: 100%;
+          mask-image: linear-gradient(#000 78%, transparent);
+        }
+        #eden-duo-product .eden-tile .eden-copy-block {
+          padding: clamp(16px, 3.5vw, 36px);
+        }
+        #eden-duo-product .eden-zero .eden-panel-heading {
+          padding-top: clamp(12px, 2.5vw, 26px);
+        }
+        #eden-duo-product .eden-zero .eden-icon {
+          margin-bottom: 5px;
+        }
+
+        #eden-duo-product .eden-programs {
+          position: relative;
+          display: flex;
+          min-height: 0;
+          aspect-ratio: 3408 / 5811;
+          flex-direction: column;
+          justify-content: space-between;
+          overflow: hidden;
+          background: var(--eden-silver);
+        }
+        #eden-duo-product .eden-programs > img {
+          position: absolute;
+          inset: 0;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+        #eden-duo-product .eden-program-block {
+          z-index: 1;
+          padding: clamp(20px, 4.2vw, 44px);
+        }
+        #eden-duo-product .eden-manual {
+          color: #fff;
+        }
+        #eden-duo-product .eden-program-list {
+          display: grid;
+          grid-template-columns: repeat(5, minmax(0, 1fr));
+          gap: clamp(6px, 1.25vw, 14px);
+          padding: 0;
+          margin-top: clamp(14px, 3.4vw, 35px);
+          list-style: none;
+        }
+        #eden-duo-product .eden-manual .eden-program-list {
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+        #eden-duo-product .eden-program-list li {
+          display: grid;
+          min-height: clamp(34px, 4.9vw, 50px);
+          place-items: center;
+          padding: 4px 3px;
+          margin: 0;
+          border-radius: clamp(6px, 1.4vw, 15px);
+          background: linear-gradient(#fbfbfb, #d4d7e0);
+          box-shadow: 2px 7px 10px #23293655;
+          color: #282a2e;
+          font-size: clamp(11px, 1.45vw, 15px);
+          font-weight: 700;
+          line-height: 1.05;
+          text-transform: uppercase;
+          overflow-wrap: anywhere;
+        }
+
+        #eden-duo-product .eden-second {
+          gap: var(--eden-gap);
+          margin-top: clamp(35px, 6.8vw, 72px);
+        }
+        #eden-duo-product .eden-remote {
+          align-items: center;
+        }
+        #eden-duo-product .eden-remote .eden-copy-block {
+          grid-column: 1;
+          grid-row: 1;
+        }
+        #eden-duo-product .eden-remote > img {
+          grid-column: 2;
+          grid-row: 1;
+        }
+        #eden-duo-product .eden-extra {
+          position: relative;
+          background: var(--eden-silver);
+        }
+        #eden-duo-product .eden-extra > img {
+          width: 100%;
+        }
+        #eden-duo-product .eden-extra > .eden-title {
+          position: absolute;
+          z-index: 1;
+          inset: clamp(14px, 4vw, 42px) 12px auto;
+          text-align: center;
+        }
+        #eden-duo-product .eden-extra-grid {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: clamp(14px, 4vw, 42px);
+          padding: 0 var(--eden-pad) var(--eden-pad);
+        }
+        #eden-duo-product .eden-extra-item {
+          display: grid;
+          grid-template-columns: auto minmax(0, 1fr);
+          gap: clamp(9px, 1.7vw, 20px);
+        }
+        #eden-duo-product .eden-extra-item img {
+          width: clamp(24px, 5.3vw, 58px);
+        }
+        #eden-duo-product .eden-extra-item p {
+          margin-top: 5px;
+        }
+
+        #eden-duo-product .eden-measurements {
+          margin-top: clamp(52px, 11vw, 116px);
+          color: #181818;
+        }
+        #eden-duo-product .eden-measurements-header {
+          margin: 0 auto clamp(18px, 5vw, 45px);
+          text-align: center;
+        }
+        #eden-duo-product .eden-packaging {
+          display: grid;
+          grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.4fr);
+          align-items: start;
+          gap: clamp(14px, 5vw, 50px);
+        }
+        #eden-duo-product .eden-packaging > img {
+          width: min(100%, 270px);
+          margin-inline: auto;
+        }
+        #eden-duo-product .eden-boxes {
+          align-items: end;
+          gap: var(--eden-gap);
+        }
+        #eden-duo-product .eden-boxes figcaption {
+          margin: 9px 0 0;
+          text-align: center;
+          font-weight: 700;
+          text-transform: uppercase;
+        }
+        #eden-duo-product .eden-measuring-guide {
+          margin-top: clamp(16px, 3.6vw, 36px);
+        }
+        #eden-duo-product .eden-measuring-guide ul {
+          padding-inline-start: 18px;
+          margin-top: 8px;
+          list-style: disc;
+        }
+        #eden-duo-product .eden-dimensions {
+          display: grid;
+          grid-template-columns: minmax(0, 0.56fr) minmax(0, 1.45fr);
+          align-items: end;
+          gap: clamp(12px, 4vw, 38px);
+        }
+        #eden-duo-product .eden-dimensions img {
+          width: 100%;
+        }
+        #eden-duo-product .eden-specification {
+          margin: clamp(48px, 9vw, 100px) 0;
+        }
+
+        @media (max-width: 650px) {
+          #eden-duo-product .eden-mech-body {
+            flex-direction: column;
+            aspect-ratio: auto;
+          }
+          #eden-duo-product .eden-mech-body > img {
+            position: static;
+            width: 100%;
+          }
+          #eden-duo-product .eden-mech-copy {
+            width: 100%;
+            padding: 0 var(--eden-pad) var(--eden-pad);
+          }
+          #eden-duo-product .eden-health-details {
+            column-gap: 12px;
+          }
+          #eden-duo-product .eden-air .eden-copy-block,
+          #eden-duo-product .eden-air .eden-wide-image,
+          #eden-duo-product .eden-remote .eden-copy-block,
+          #eden-duo-product .eden-remote > img {
+            grid-column: auto;
+            grid-row: auto;
+          }
+          #eden-duo-product .eden-details .eden-white-split,
+          #eden-duo-product .eden-sonic-intro,
+          #eden-duo-product .eden-remote {
+            grid-template-columns: 1fr;
+          }
+          #eden-duo-product .eden-details .eden-white-split > img {
+            width: min(100%, 450px);
+            margin-inline: auto;
+          }
+          #eden-duo-product .eden-calf .eden-video {
+            width: min(100%, 370px);
+          }
+          #eden-duo-product .eden-programs {
+            aspect-ratio: auto;
+          }
+          #eden-duo-product .eden-programs > img {
+            position: static;
+            width: 100%;
+            height: auto;
+            max-height: 480px;
+            object-fit: cover;
+            object-position: center;
+          }
+          #eden-duo-product .eden-auto {
+            order: -1;
+          }
+          #eden-duo-product .eden-manual {
+            background: #5a5d64;
+          }
+          #eden-duo-product .eden-program-list {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+          }
+        }
+        @media (max-width: 455px) {
+          #eden-duo-product .eden-compare,
+          #eden-duo-product .eden-health-details,
+          #eden-duo-product .eden-science,
+          #eden-duo-product .eden-tiles,
+          #eden-duo-product .eden-extra-grid,
+          #eden-duo-product .eden-packaging {
+            grid-template-columns: 1fr;
+          }
+          #eden-duo-product .eden-compare-mark {
+            margin-inline: auto;
+            display: none;
+          }
+          #eden-duo-product .eden-phone-mode {
+            justify-content: center;
+          }
+          #eden-duo-product .eden-health-details > :first-child,
+          #eden-duo-product .eden-science > :first-child {
+            grid-row: 2;
+          }
+          #eden-duo-product .eden-health-details > .eden-metrics {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+          }
+          #eden-duo-product .eden-health-details .eden-metrics li {
+            overflow-wrap: anywhere;
+          }
+          #eden-duo-product .eden-packaging > img {
+            max-height: 280px;
+            object-fit: contain;
+          }
+          #eden-duo-product .eden-extra > .eden-title {
+            font-size: 20px;
+          }
+        }
+      </style>
+      <header>
+        <h2 class="eden-sr" id="eden-duo-title">
+          Osaki Eden Duo 4D + 2D Massage Chair
+        </h2>
+        <img
+          class="eden-hero"
+          src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-hero.webp?v=1798562027"
+          alt="Osaki Eden Duo 4D + 2D in Slate Gray"
+          width="1800"
+          height="1068"
+          fetchpriority="high"
+        />
+        <div class="eden-intro">
+          <p>
+            Experience a new standard of luxury wellness with the Eden Duo
+            Massage Chair, where sophisticated design meets intelligent
+            innovation. Featuring an advanced dual 4D + 2D massage mechanism,
+            Eden Duo delivers a dynamic, multidimensional massage experience
+            designed to provide exceptional comfort and relaxation. Its
+            AI-powered Intelligent Health Detection technology brings a
+            personalized approach to wellness, while integrated Sonic Wave
+            Bluetooth Speakers create an immersive sound experience that
+            enhances every moment of tranquility.
+          </p>
+          <p>
+            Thoughtfully engineered to harmonize technology, comfort, and
+            elegance, Eden Duo transforms everyday relaxation into an
+            extraordinary wellness experience.
+          </p>
         </div>
+      </header>
+
+      <fieldset class="eden-carousel">
+        <legend class="eden-sr">Explore Eden Duo colors</legend>
+        <div class="eden-color-stage" id="eden-duo-color-stage">
+          <img
+            class="eden-color-img"
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-all-colors.webp?v=1798562027"
+            alt="Eden Duo in Slate Gray, Black, and Walnut"
+            width="1500"
+            height="622"
+            loading="lazy"
+            decoding="async"
+            data-eden-color="all"
+          />
+          <img
+            class="eden-color-img"
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-black.webp?v=1798562027"
+            alt="Eden Duo in Black"
+            width="1137"
+            height="1110"
+            loading="lazy"
+            decoding="async"
+            data-eden-color="black"
+          />
+          <img
+            class="eden-color-img"
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-walnut.webp?v=1798562027"
+            alt="Eden Duo in Walnut"
+            width="1137"
+            height="1110"
+            loading="lazy"
+            decoding="async"
+            data-eden-color="walnut"
+          />
+          <img
+            class="eden-color-img"
+            src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-slate-gray.webp?v=1798562027"
+            alt="Eden Duo in Slate Gray"
+            width="1137"
+            height="1110"
+            fetchpriority="high"
+            data-eden-color="slate-gray"
+          />
+          <button
+            type="button"
+            class="eden-arrow eden-prev"
+            aria-label="Previous color"
+            aria-controls="eden-duo-color-stage"
+          ></button>
+          <button
+            type="button"
+            class="eden-arrow eden-next"
+            aria-label="Next color"
+            aria-controls="eden-duo-color-stage"
+          ></button>
+        </div>
+        <div class="eden-swatches">
+          <label class="eden-swatch eden-swatch-all"
+            ><input type="radio" name="eden-duo-color" value="all" /><span
+              class="eden-sr"
+              >All colors</span
+            ></label
+          >
+          <label class="eden-swatch eden-swatch-black"
+            ><input type="radio" name="eden-duo-color" value="black" /><span
+              class="eden-sr"
+              >Black</span
+            ></label
+          >
+          <label class="eden-swatch eden-swatch-walnut"
+            ><input type="radio" name="eden-duo-color" value="walnut" /><span
+              class="eden-sr"
+              >Walnut</span
+            ></label
+          >
+          <label class="eden-swatch eden-swatch-gray"
+            ><input
+              type="radio"
+              name="eden-duo-color"
+              value="slate-gray"
+              checked
+            /><span class="eden-sr">Slate Gray</span></label
+          >
+        </div>
+      </fieldset>
+
+      <div class="eden-content">
+        <div class="eden-panels">
+          <section class="eden-panel eden-mech" aria-labelledby="eden-duo-mech">
+            <div class="eden-panel-index">
+              <span>Key Feature</span><span>01</span>
+            </div>
+            <div class="eden-mech-body">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-eden-duo-dual-mechanism-detail.webp?v=1798645834"
+                width="1135"
+                height="727"
+                loading="lazy"
+                decoding="async"
+                alt="4D roller movement along the back and the dedicated 2D mechanism beneath the seat"
+              />
+              <div class="eden-mech-copy">
+                <img
+                  class="eden-icon"
+                  src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-17.eden_duo_icon_mech.png?v=1798645831"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <h2 class="eden-title" id="eden-duo-mech">
+                  Dual Mech 4D + 2D<br />Massage Technology
+                </h2>
+                <p class="eden-copy">
+                  The Dual Mech 4D + 2D Massage Technology utilizes two
+                  independent massage mechanisms to provide more comprehensive
+                  body coverage. The advanced 4D mechanism delivers dynamic,
+                  human-like massage techniques along the back with five
+                  intensity levels. The dedicated 2D mechanism targets the
+                  glutes and upper hamstrings with deep, consistent pressure for
+                  enhanced lower-body relief.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <section
+            class="eden-panel eden-panel-bg"
+            aria-labelledby="eden-duo-health"
+            style="
+              --eden-backdrop: url(&quot;https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-19.eden_duo_bg_AI.webp?v=1798645831&quot;);
+            "
+          >
+            <div class="eden-panel-index">
+              <span>Key Feature</span><span>02</span>
+            </div>
+            <div class="eden-panel-content">
+              <div class="eden-pair">
+                <img
+                  class="eden-sealed-image"
+                  src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-hand-sensor.webp?v=1798562027"
+                  alt="Integrated hand sensor"
+                  width="1293"
+                  height="1293"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <img
+                  class="eden-sealed-image"
+                  src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-health-display.webp?v=1798562027"
+                  alt="Tablet showing wellness readings"
+                  width="1293"
+                  height="1293"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="eden-health-details">
+                <div>
+                  <h2 class="eden-title" id="eden-duo-health">
+                    Intelligent<br />Health Detection
+                  </h2>
+                  <p class="eden-copy">
+                    The Eden Duo massage chair features an advanced health
+                    monitoring system that measures key wellness indicators,
+                    including blood oxygen, heart rate, fatigue index, and micro
+                    circulation. Powered by intelligent AI technology, it
+                    analyzes this data to deliver a personalized massage
+                    experience tailored to your body's unique needs in real
+                    time.
+                  </p>
+                </div>
+                <ul class="eden-metrics">
+                  <li>
+                    <img
+                      src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-22.eden_duo_icon_blood-oxygen.png?v=1798645831"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />Blood<br />oxygen
+                  </li>
+                  <li>
+                    <img
+                      src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-23.eden_duo_icon_heart.png?v=1798645831"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />Heart<br />rate
+                  </li>
+                  <li>
+                    <img
+                      src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-24.eden_duo_icon_fatigue.png?v=1798645831"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />Fatigue<br />index
+                  </li>
+                  <li>
+                    <img
+                      src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-25.eden_duo_icon_micro-circulation.png?v=1798645831"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />Micro<br />circulation
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section
+            class="eden-panel eden-panel-bg"
+            aria-labelledby="eden-duo-phone"
+            style="
+              --eden-backdrop: url(&quot;https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-27.eden_duo_bg_bluetooth.webp?v=1798645831&quot;);
+            "
+          >
+            <div class="eden-panel-index">
+              <span>Key Feature</span><span>03</span>
+            </div>
+            <div class="eden-panel-content eden-center">
+              <div class="eden-panel-heading">
+                <img
+                  class="eden-icon"
+                  src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-26.eden_duo_icon_bluetooth.png?v=1798645831"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <h2 class="eden-title" id="eden-duo-phone">
+                  Phone Controller<br />via Bluetooth
+                </h2>
+                <p class="eden-copy">
+                  The Bluetooth controller offers seamless smartphone
+                  integration, allowing you to effortlessly manage your music
+                  and settings directly from the remote without interrupting
+                  your relaxation experience.
+                </p>
+              </div>
+              <div class="eden-pair eden-phone-pair">
+                <img
+                  class="eden-sealed-image"
+                  src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-phone-mount.webp?v=1798562027"
+                  alt="Phone mounted above the tablet"
+                  width="1260"
+                  height="1260"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <img
+                  class="eden-sealed-image"
+                  src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-phone-control.webp?v=1798562027"
+                  alt="Phone control on the armrest"
+                  width="1260"
+                  height="1260"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="eden-phone-card">
+                <h3 class="eden-subtitle">Set Up Bluetooth</h3>
+                <ol class="eden-phone-steps">
+                  <li>
+                    <img
+                      src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-30.eden_duo_icon_1.png?v=1798645831"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />Turn on Bluetooth on your phone.
+                  </li>
+                  <li>
+                    <img
+                      src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-31.eden_duo_icon_2.png?v=1798645831"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />Select JL_HID_DEBUG(BLE).
+                  </li>
+                </ol>
+              </div>
+              <div class="eden-phone-card">
+                <h3 class="eden-subtitle">Turn On AssistiveTouch</h3>
+                <ol
+                  class="eden-phone-path"
+                  aria-label="AssistiveTouch settings path"
+                >
+                  <li>
+                    <img
+                      src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-32.eden_duo_icon_setting.png?v=1798645832"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />Settings
+                  </li>
+                  <li>
+                    <img
+                      src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-33.eden_duo_icon_access.png?v=1798645832"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />Accessibility
+                  </li>
+                  <li>
+                    <img
+                      src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-34.eden_duo_icon_touch.png?v=1798645832"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />Touch
+                  </li>
+                  <li>AssistiveTouch On</li>
+                </ol>
+                <div class="eden-phone-modes">
+                  <p class="eden-phone-mode">
+                    <strong
+                      ><img
+                        src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-35.eden_duo_icon_apple.png?v=1798645832"
+                        alt=""
+                        loading="lazy"
+                        decoding="async"
+                      />iPhone users</strong
+                    >
+                    <span>Mode 1 recommended</span>
+                  </p>
+                  <p class="eden-phone-mode">
+                    <strong
+                      ><img
+                        src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-36.eden_duo_icon_android.png?v=1798645832"
+                        alt=""
+                        loading="lazy"
+                        decoding="async"
+                      />Android users</strong
+                    >
+                    <span>Mode 2 recommended</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section
+            class="eden-panel eden-sonic"
+            aria-labelledby="eden-duo-sonic"
+          >
+            <div class="eden-panel-index">
+              <span>Key Feature</span><span>04</span>
+            </div>
+            <div class="eden-panel-content">
+              <div class="eden-panel-heading eden-center">
+                <img
+                  class="eden-icon"
+                  src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-37.eden_duo_icon_speakers.png?v=1798645832"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <h2 class="eden-title" id="eden-duo-sonic">
+                  4D+ Acoustic Wave<br />Bluetooth Speakers
+                </h2>
+              </div>
+              <div class="eden-split eden-sonic-intro">
+                <video
+                  class="eden-video"
+                  src="https://cdn.shopify.com/videos/c/vp/e1fca551e6ec4d538342b2221f4969a3/e1fca551e6ec4d538342b2221f4969a3.HD-720p-1.6Mbps-107128934.mp4"
+                  aria-label="Acoustic wave massage demonstration"
+                  muted
+                  loop
+                  autoplay
+                  playsinline
+                ></video>
+                <div>
+                  <p class="eden-copy">
+                    The 4D+ Acoustic Wave system delivers a deeply soothing
+                    massage experience, extending from the neck to the glutes.
+                    As the rollers work to release built-up tension, advanced
+                    Acoustic Wave technology introduces gentle, low-frequency
+                    micro-vibrations that synchronize with the rhythm of your
+                    music, creating an immersive massage experience that
+                    harmonizes sound, movement, and relaxation.
+                  </p>
+                  <ul class="eden-metrics eden-sonic-icons">
+                    <li>
+                      <img
+                        src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-38.eden_duo_icon_faster-recovery.png?v=1798645832"
+                        alt=""
+                        loading="lazy"
+                        decoding="async"
+                      />Faster<br />recovery
+                    </li>
+                    <li>
+                      <img
+                        src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-39.eden_duo_icon_reduced-muscle.png?v=1798645832"
+                        alt=""
+                        loading="lazy"
+                        decoding="async"
+                      />Reduced<br />muscle stiffness
+                    </li>
+                    <li>
+                      <img
+                        src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-40.eden_duo_icon_improved-oxygen.png?v=1798645832"
+                        alt=""
+                        loading="lazy"
+                        decoding="async"
+                      />Improved nutrient<br />and oxygen flow
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <img
+                class="eden-wide-image"
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-speakers.webp?v=1798562027"
+                alt="Integrated Bluetooth speakers"
+                width="1500"
+                height="887"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="eden-compare">
+                <figure>
+                  <figcaption class="eden-subtitle">
+                    Traditional Massage
+                  </figcaption>
+                  <img
+                    src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-traditional-massage.webp?v=1798562027"
+                    alt="Traditional massage mechanism"
+                    width="1263"
+                    height="999"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <ul class="eden-bullets">
+                    <li>Surface-based pressure</li>
+                    <li>Roller-driven mechanical movement</li>
+                    <li>Contact-point compression</li>
+                  </ul>
+                </figure>
+                <img
+                  class="eden-compare-mark"
+                  src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-43.eden_duo_vs.png?v=1798645832"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figure>
+                  <figcaption class="eden-subtitle">
+                    Acoustic Wave Massage
+                  </figcaption>
+                  <img
+                    src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-acoustic-wave.webp?v=1798562028"
+                    alt="Acoustic wave massage mechanism"
+                    width="1263"
+                    height="999"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <ul class="eden-bullets">
+                    <li>
+                      Dual delivery: precision rollers + integrated resonance
+                    </li>
+                    <li>Depth-enhanced sensation without increased pressure</li>
+                    <li>Internal vibration support beyond surface contact</li>
+                  </ul>
+                </figure>
+              </div>
+              <p class="eden-sonic-line eden-center">
+                More than hardware — an evolved massage design.
+              </p>
+              <div class="eden-split eden-science">
+                <div>
+                  <h3 class="eden-title">The Science of Acoustic Wave</h3>
+                  <p class="eden-copy">
+                    Acoustic Wave technology delivers synchronized,
+                    low-frequency vibroacoustic stimulation beyond the surface.
+                    By combining calibrated resonance with precision roller
+                    mechanics, it enhances the massage experience without
+                    increasing pressure. Engineered for precision, not force.
+                  </p>
+                </div>
+                <img
+                  class="eden-sealed-image"
+                  src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-acoustic-wave-mechanism.webp?v=1798562028"
+                  alt="Acoustic wave mechanism detail"
+                  width="1500"
+                  height="1500"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </div>
+          </section>
+
+          <section
+            class="eden-panel eden-panel-bg eden-voice"
+            aria-labelledby="eden-duo-voice"
+            style="
+              --eden-backdrop: url(&quot;https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-47.eden_duo_bg_voice.webp?v=1798645833&quot;);
+            "
+          >
+            <div class="eden-panel-index">
+              <span>Key Feature</span><span>05</span>
+            </div>
+            <div class="eden-panel-content">
+              <div class="eden-panel-heading eden-center">
+                <img
+                  class="eden-icon"
+                  src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-46.eden_duo_icon_voice.png?v=1798645833"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <h2 class="eden-title" id="eden-duo-voice">
+                  Intelligent<br />Voice Control
+                </h2>
+                <p class="eden-copy">
+                  Enjoy effortless control with Intelligent Voice Control.
+                  Simply speak your commands to adjust massage settings, select
+                  programs, and personalize your relaxation experience—all
+                  without lifting a finger.
+                </p>
+              </div>
+            </div>
+            <img
+              class="eden-wide-image"
+              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-voice-control.webp?v=1798562028"
+              alt="A seated user activating voice control"
+              width="1500"
+              height="903"
+              loading="lazy"
+              decoding="async"
+            />
+          </section>
+
+          <section
+            class="eden-panel eden-panel-bg eden-calf"
+            aria-labelledby="eden-duo-calf"
+            style="
+              --eden-backdrop: url(&quot;https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-50.eden_duo_bg_calf.webp?v=1798645833&quot;);
+            "
+          >
+            <div class="eden-panel-index">
+              <span>Key Feature</span><span>06</span>
+            </div>
+            <div class="eden-panel-content eden-center">
+              <div class="eden-panel-heading">
+                <img
+                  class="eden-icon"
+                  src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-49.eden_duo_icon_calf.png?v=1798645833"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <h2 class="eden-title" id="eden-duo-calf">
+                  Deep Calf<br />Kneading Massage
+                </h2>
+                <p class="eden-copy">
+                  Experience targeted lower-leg relief with the Eden Duo’s deep
+                  calf kneading massage. The kneading mechanism applies a steady
+                  rolling motion around the calves for a soothing massage
+                  experience.
+                </p>
+              </div>
+              <video
+                class="eden-video"
+                src="https://cdn.shopify.com/videos/c/vp/d1920eb9080a458f937fe719d1901e08/d1920eb9080a458f937fe719d1901e08.HD-1080p-2.5Mbps-107128933.mp4"
+                aria-label="Calf kneading demonstration"
+                muted
+                loop
+                autoplay
+                playsinline
+              ></video>
+            </div>
+          </section>
+        </div>
+
+        <div class="eden-details">
+          <section
+            class="eden-split eden-white-split eden-air"
+            aria-labelledby="eden-duo-air"
+          >
+            <img
+              class="eden-wide-image"
+              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-air-compression.webp?v=1798562028"
+              alt="Air massage zones at the shoulders, arms, calves, and feet"
+              width="1491"
+              height="1500"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="eden-copy-block">
+              <img
+                class="eden-icon"
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-52.eden_duo_icon_air.png?v=1798645833"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+              <h2 class="eden-title" id="eden-duo-air">
+                32-Cell Air<br />Compression<br />Massage
+              </h2>
+              <p class="eden-copy">
+                Indulge in full-body relaxation with the Eden Duo’s 32-Cell Air
+                Compression Massage System, designed to provide precise,
+                rhythmic compression throughout the body. This refined massage
+                technology helps relieve built-up tension, enhance circulation,
+                and create a luxurious sense of total-body rejuvenation.
+              </p>
+            </div>
+          </section>
+
+          <section
+            class="eden-split eden-white-split"
+            aria-labelledby="eden-duo-heat"
+          >
+            <img
+              class="eden-wide-image"
+              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-heating.webp?v=1798562028"
+              alt="Calf and lumbar heating zones"
+              width="1500"
+              height="1500"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="eden-copy-block">
+              <img
+                class="eden-icon"
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-54.eden_duo_icon_heating.png?v=1798645833"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+              <h2 class="eden-title" id="eden-duo-heat">
+                Calf &amp; Lumbar<br />Heating Therapy
+              </h2>
+              <p class="eden-copy">
+                Designed for enhanced comfort, the Eden Duo provides targeted
+                warmth to the lower back and calves. This helps ease muscle
+                tension, promote circulation, and elevate relaxation throughout
+                your massage.
+              </p>
+              <p class="eden-heat-note">
+                The heating therapy provides warmth in the range of
+                approximately 75–83°F.
+              </p>
+            </div>
+          </section>
+
+          <div class="eden-tiles">
+            <section class="eden-tile" aria-labelledby="eden-duo-space">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-space-saving.webp?v=1798562028"
+                alt="Seven inches of wall clearance for reclining"
+                width="1484"
+                height="1500"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="eden-copy-block">
+                <img
+                  class="eden-icon"
+                  src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-57.eden_duo_icon_space-saving.png?v=1798645833"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <h2 class="eden-title" id="eden-duo-space">
+                  Space-Saving Technology
+                </h2>
+                <p class="eden-copy">
+                  The Eden Duo features Space-Saving Technology, allowing it to
+                  recline fully while requiring minimal distance from the wall.
+                  This smart design maximizes placement flexibility and helps
+                  you enjoy a premium massage experience in virtually any room.
+                </p>
+              </div>
+            </section>
+            <section class="eden-tile" aria-labelledby="eden-duo-scan">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-body-scan.webp?v=1798562028"
+                alt="Body scan along the back"
+                width="1484"
+                height="1500"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="eden-copy-block">
+                <img
+                  class="eden-icon"
+                  src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-59.eden_duo_icon_body-scan.png?v=1798645833"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <h2 class="eden-title" id="eden-duo-scan">
+                  Body Scan Technology
+                </h2>
+                <p class="eden-copy">
+                  The Eden Duo features Body Scan Technology, which maps the
+                  unique contours of your body before each session. This allows
+                  the massage rollers to target key pressure points with greater
+                  accuracy, delivering a more personalized and effective
+                  massage.
+                </p>
+              </div>
+            </section>
+          </div>
+
+          <section class="eden-zero" aria-labelledby="eden-duo-zero">
+            <img
+              class="eden-wide-image"
+              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-zero-gravity.webp?v=1798562028"
+              alt="Eden Duo in the zero gravity position"
+              width="1500"
+              height="725"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="eden-panel-heading eden-center">
+              <img
+                class="eden-icon"
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-61.eden_duo_icon_ZG.png?v=1798645833"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+              <h2 class="eden-title" id="eden-duo-zero">
+                3-Stage Zero Gravity
+              </h2>
+              <p class="eden-copy">
+                Inspired by NASA’s Zero Gravity technology, the Eden Duo offers
+                three stages of recline that gently elevate your body into a
+                near-weightless position, reducing spinal compression and
+                enhancing overall comfort and relaxation during every massage.
+              </p>
+            </div>
+          </section>
+        </div>
+
+        <div class="eden-panels eden-second">
+          <section
+            class="eden-programs"
+            aria-label="Massage programs and techniques"
+          >
+            <img
+              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-programs.webp?v=1798562028"
+              alt="A seated user running a massage program"
+              width="880"
+              height="1500"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="eden-program-block eden-auto eden-center">
+              <h2 class="eden-title">20 Auto Programs</h2>
+              <p class="eden-copy">
+                Personalized massage programs tailored to your needs.
+              </p>
+              <ul class="eden-program-list">
+                <li>Demo</li>
+                <li>Smart Care</li>
+                <li>Body Circulation</li>
+                <li>Deep Tissue</li>
+                <li>Thai Stretch</li>
+                <li>Energetic Morning</li>
+                <li>Revitalize</li>
+                <li>Sweet Dreams</li>
+                <li>Care</li>
+                <li>Calm</li>
+                <li>Lumbar Care</li>
+                <li>Spine Care</li>
+                <li>Hip Care</li>
+                <li>Knee Care</li>
+                <li>Joint Care</li>
+                <li>Calm</li>
+                <li>Recover</li>
+                <li>Relax</li>
+                <li>Comfort</li>
+                <li>Sleep</li>
+              </ul>
+            </div>
+            <div class="eden-program-block eden-manual eden-center">
+              <h2 class="eden-title">12 Manual Modes</h2>
+              <p class="eden-copy">
+                Custom manual techniques that target where you need relief most.
+              </p>
+              <ul class="eden-program-list">
+                <li>Kneading</li>
+                <li>Tapping</li>
+                <li>Clapping</li>
+                <li>Swedish</li>
+                <li>Rolling</li>
+                <li>Shiatsu</li>
+                <li>Scraping</li>
+                <li>Pressing</li>
+                <li>Pointing</li>
+                <li>Soothing</li>
+                <li>Dialing</li>
+                <li>Knocking</li>
+              </ul>
+            </div>
+          </section>
+
+          <div class="eden-tiles">
+            <section class="eden-tile" aria-labelledby="eden-duo-footrest">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-footrest.webp?v=1798562028"
+                alt="Automatic footrest with 6.5 inches of extension"
+                width="1481"
+                height="1500"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="eden-copy-block">
+                <img
+                  class="eden-icon"
+                  src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-64.eden_duo_icon_footrest.png?v=1798645833"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <h2 class="eden-title" id="eden-duo-footrest">
+                  Automatic Extendable Footrest
+                </h2>
+                <p class="eden-copy">
+                  The Automatic Extendable Footrest seamlessly adjusts to your
+                  leg length for a customized fit. Designed to accommodate a
+                  wide range of heights and body types, it ensures exceptional
+                  comfort and personalized support for a truly luxurious massage
+                  experience.
+                </p>
+              </div>
+            </section>
+            <section class="eden-tile" aria-labelledby="eden-duo-rollers">
+              <img
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-foot-rollers.webp?v=1798562028"
+                alt="Three massage rollers beneath the foot"
+                width="1484"
+                height="1500"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="eden-copy-block">
+                <img
+                  class="eden-icon"
+                  src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-66.eden_duo_icon_foot-rollers.png?v=1798645834"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <h2 class="eden-title" id="eden-duo-rollers">
+                  3 Specialized Foot Rollers Massage
+                </h2>
+                <p class="eden-copy">
+                  Equipped with 3 Specialized Foot Rollers, the Eden Duo
+                  provides targeted massage therapy to the soles of your feet.
+                  The multi-point rolling action helps soothe aching feet in 3
+                  adjustable intensity levels, as well as an off mode that
+                  cycles through the levels.
+                </p>
+              </div>
+            </section>
+          </div>
+
+          <section
+            class="eden-panel eden-panel-bg eden-split eden-panel-content eden-remote"
+            aria-labelledby="eden-duo-remote"
+            style="
+              --eden-backdrop: url(&quot;https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-68.eden_duo_BG_remote.webp?v=1798645834&quot;);
+            "
+          >
+            <img
+              class="eden-sealed-image"
+              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-touchscreen.webp?v=1798562028"
+              alt="A user adjusting the touchscreen remote"
+              width="1479"
+              height="1479"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="eden-copy-block">
+              <img
+                class="eden-icon"
+                src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-67.eden_duo_icon_remote.png?v=1798645834"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+              <h2 class="eden-title" id="eden-duo-remote">
+                Touchscreen<br />Remote
+              </h2>
+              <p class="eden-copy">
+                Take complete control of your massage experience with an
+                intuitive touchscreen remote. Easily adjust massage settings,
+                explore personalized programs, and fine-tune your comfort with
+                just a tap.
+              </p>
+            </div>
+          </section>
+
+          <section class="eden-extra" aria-labelledby="eden-duo-extras">
+            <h2 class="eden-title" id="eden-duo-extras">Extra Features</h2>
+            <img
+              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-extra-features.webp?v=1798562029"
+              alt="Charging points, tablet, and shortcut panel"
+              width="1459"
+              height="1500"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="eden-extra-grid">
+              <div class="eden-extra-item">
+                <img
+                  class="eden-icon"
+                  src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-71.eden_duo_icon_extra.png?v=1798645834"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3 class="eden-subtitle">Wireless Charging</h3>
+                  <p>
+                    Keep your devices powered effortlessly with a convenient
+                    wireless charging port, so you can stay connected while you
+                    relax.
+                  </p>
+                </div>
+              </div>
+              <div class="eden-extra-item">
+                <img
+                  class="eden-icon"
+                  src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-72.eden_duo_icon_memory.png?v=1798645834"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3 class="eden-subtitle">Memory Function</h3>
+                  <p>
+                    The Eden Duo features Memory Settings, allowing you to save
+                    your preferred massage programs and adjustments for
+                    convenient access.
+                  </p>
+                </div>
+              </div>
+              <div class="eden-extra-item">
+                <img
+                  class="eden-icon"
+                  src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-73.eden_duo_icon_USB.png?v=1798645834"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3 class="eden-subtitle">USB Charging</h3>
+                  <p>
+                    Stay powered throughout your relaxation with a convenient
+                    USB charging port for easy, reliable device charging.
+                  </p>
+                </div>
+              </div>
+              <div class="eden-extra-item">
+                <img
+                  class="eden-icon"
+                  src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-detail-74.eden_duo_icon_panel.png?v=1798645834"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <h3 class="eden-subtitle">Shortcut Panel</h3>
+                  <p>
+                    Enjoy effortless control with a convenient shortcut panel
+                    that puts your favorite massage functions right at your
+                    fingertips.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <section class="eden-measurements" aria-labelledby="eden-duo-doorway">
+          <header class="eden-measurements-header">
+            <h2 class="eden-title" id="eden-duo-doorway">
+              Minimum Doorway &amp; Packaging
+            </h2>
+          </header>
+          <div class="eden-packaging">
+            <img
+              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-doorway.webp?v=1798562030"
+              alt="Assembled chair with a 30-inch minimum doorway"
+              width="812"
+              height="1500"
+              loading="lazy"
+              decoding="async"
+            />
+            <div>
+              <div class="eden-pair eden-boxes">
+                <figure>
+                  <img
+                    src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-packaging-1.webp?v=1798562029"
+                    alt="Chair carton, 30 by 63 by 34 inches"
+                    width="1197"
+                    height="984"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </figure>
+                <figure>
+                  <img
+                    src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-packaging-2.webp?v=1798562029"
+                    alt="Footrest carton, 22.8 by 25 by 27 inches"
+                    width="984"
+                    height="984"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </figure>
+              </div>
+              <div class="eden-measuring-guide">
+                <h3 class="eden-subtitle">Measuring Guide</h3>
+                <ul>
+                  <li>
+                    Calculate the doorway width by subtracting 1 inch from the
+                    smallest inner width of the door frame (1/2 inch from each
+                    side).
+                  </li>
+                  <li>
+                    Please use a standard measuring tape to measure the doorway.
+                  </li>
+                  <li>
+                    If the door cannot be fully opened, open it as much as
+                    possible and measure from the edge of the door hinge.
+                  </li>
+                  <li>
+                    If there is a rounded curve on the wall, calculate the inner
+                    width based on the most protruding point of the wall.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="eden-measurements"
+          aria-labelledby="eden-duo-dimensions"
+        >
+          <header class="eden-measurements-header">
+            <h2 class="eden-title" id="eden-duo-dimensions">Dimensions</h2>
+          </header>
+          <div class="eden-dimensions">
+            <img
+              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-front-dimensions.webp?v=1798562029"
+              alt="Front view with chair, shoulder, and seat widths"
+              width="813"
+              height="1500"
+              loading="lazy"
+              decoding="async"
+            />
+            <img
+              src="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-page-side-dimensions.webp?v=1798562029"
+              alt="Side view with upright and reclined dimensions"
+              width="1500"
+              height="1113"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </section>
+
+        <section class="eden-specification">
+          <div
+            class="tw-p-10 tw-text-center tw-text-3xl tw-font-bold md:tw-text-4xl lg:tw-text-5xl"
+          >
+            Specification
+          </div>
+          <div class="tw-text-xl tw-font-normal">
+            <div
+              class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 lg:tw-flex-row"
+            >
+              <div class="tw-w-64 tw-font-bold">Product Name</div>
+              <div>Eden Duo</div>
+            </div>
+            <div
+              class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 lg:tw-flex-row"
+            >
+              <div class="tw-w-64 tw-shrink-0 tw-font-bold">User Manual</div>
+              <div class="tw-grid tw-w-full tw-grid-cols-2 tw-gap-2">
+                <a
+                  class="!tw-text-red-500 !tw-no-underline"
+                  href="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-instruction-manual.pdf?v=1798562031"
+                  target="_blank"
+                  >Download</a
+                >
+              </div>
+            </div>
+            <div
+              class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 md:tw-flex-row"
+            >
+              <div class="tw-w-64 tw-shrink-0 tw-font-bold">Power Supply</div>
+              <div>110 - 120V</div>
+            </div>
+            <div
+              class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 md:tw-flex-row"
+            >
+              <div class="tw-w-64 tw-shrink-0 tw-font-bold">Rate Frequency</div>
+              <div>60Hz</div>
+            </div>
+            <div
+              class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 md:tw-flex-row"
+            >
+              <div class="tw-w-64 tw-shrink-0 tw-font-bold">
+                Chair <br class="tw-hidden lg:tw-block" />
+                Dimensions <br />
+                (W x L x H)
+              </div>
+              <div class="tw-grid tw-w-full tw-gap-2 lg:tw-grid-cols-2">
+                <div>
+                  <div class="tw-text-xl tw-font-bold">Upright</div>
+                  <div>30" x 62" x 45"</div>
+                </div>
+                <div>
+                  <div class="tw-text-xl tw-font-bold">Reclined</div>
+                  <div>30" x 77" x 33"</div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 md:tw-flex-row"
+            >
+              <div class="tw-w-64 tw-shrink-0 tw-font-bold">Chair Weight</div>
+              <div>255.6 lb</div>
+            </div>
+            <div
+              class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 md:tw-flex-row"
+            >
+              <div class="tw-w-64 tw-shrink-0 tw-font-bold">Width</div>
+              <div class="tw-grid tw-w-full tw-grid-cols-2 tw-gap-2">
+                <div>
+                  <div class="tw-text-xl tw-font-bold">Shoulder</div>
+                  <div>21.5"</div>
+                </div>
+                <div>
+                  <div class="tw-text-xl tw-font-bold">Seat</div>
+                  <div>19.5"</div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 md:tw-flex-row"
+            >
+              <div class="tw-w-64 tw-shrink-0 tw-font-bold">
+                Minimum Door Width
+              </div>
+              <div class="tw-grid tw-w-full tw-grid-cols-2 tw-gap-2">
+                <div>30"</div>
+              </div>
+            </div>
+
+            <div
+              class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 md:tw-flex-row"
+            >
+              <div class="tw-w-64 tw-shrink-0 tw-font-bold">
+                User Maximum Weight
+              </div>
+              <div>270 lb</div>
+            </div>
+            <div
+              class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 md:tw-flex-row"
+            >
+              <div class="tw-w-64 tw-shrink-0 tw-font-bold">
+                Package <br class="tw-hidden lg:tw-block" />
+                Dimensions <br />
+                (W x L x H)
+              </div>
+              <div class="tw-grid tw-w-full tw-gap-2 lg:tw-grid-cols-2">
+                <div>
+                  <div class="tw-text-xl tw-font-bold">Box 1</div>
+                  <div>30" x 63" x 34"</div>
+                </div>
+                <div>
+                  <div class="tw-text-xl tw-font-bold">Box 2</div>
+                  <div>22.8" x 25.0" x 27.0"</div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="tw-flex tw-flex-col tw-gap-2 tw-border-b tw-py-6 md:tw-flex-row"
+            >
+              <div class="tw-w-64 tw-shrink-0 tw-font-bold">Package Weight</div>
+              <div class="tw-grid tw-w-full tw-gap-2 lg:tw-grid-cols-2">
+                <div>
+                  <div class="tw-text-xl tw-font-bold">Box 1</div>
+                  <div>240.3 lb</div>
+                </div>
+                <div>
+                  <div class="tw-text-xl tw-font-bold">Box 2</div>
+                  <div>64.0 lb</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
       </div>
-      <p><a href="https://cdn.shopify.com/s/files/1/0086/1297/0558/files/eden-duo-instruction-manual.pdf?v=1798562031" target="_blank" rel="noopener">View the Eden Duo instruction manual (PDF)</a></p>
-    </section>
-  </div>
-</article>
-</body>
+
+      <script>
+        ;(() => {
+          const product = document.getElementById("eden-duo-product")
+          if (!product) return
+
+          const carousel = product.querySelector(".eden-carousel")
+          if (!carousel || carousel.dataset.bound) return
+          carousel.dataset.bound = "true"
+          const choices = [...carousel.querySelectorAll('input[type="radio"]')]
+          const advance = (step) => {
+            const current = choices.findIndex((choice) => choice.checked)
+            choices[
+              (current + step + choices.length) % choices.length
+            ].checked = true
+          }
+          carousel
+            .querySelector(".eden-prev")
+            .addEventListener("click", () => advance(-1))
+          carousel
+            .querySelector(".eden-next")
+            .addEventListener("click", () => advance(1))
+        })()
+      </script>
+    </article>
+  </body>
 </html>
